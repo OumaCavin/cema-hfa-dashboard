@@ -2,79 +2,124 @@
 # Generated for demonstration purposes
 # Author: Cavin Otieno
 
-facility_id,facility_name,county,facility_type,ownership,beds,staff_count,date_collected
-HF001,Nairobi West Hospital,Nairobi,Hospital,Public,200,450,2023-08-15
-HF002,Kenyatta National Hospital,Nairobi,Hospital,Public,500,1200,2023-08-16
-HF003,Mombasa General Hospital,Mombasa,Hospital,Public,350,800,2023-08-17
-HF004,Kisumu Level 5 Hospital,Kisumu,Hospital,Public,300,650,2023-08-18
-HF005,Eldoret Referral Hospital,Uasin Gishu,Hospital,Public,280,600,2023-08-19
-HF006,Nakuru Level 5 Hospital,Nakuru,Hospital,Public,250,550,2023-08-20
-HF007,Kakamega Level 5 Hospital,Kakamega,Hospital,Public,220,480,2023-08-21
-HF008,Garissa Provincial Hospital,Garissa,Hospital,Public,180,400,2023-08-22
-HF009,Kisii Level 5 Hospital,Kisii,Hospital,Public,200,450,2023-08-23
-HF010,Nyeri Referral Hospital,Nyeri,Hospital,Public,250,520,2023-08-24
-HF011,St. Mary's Mission Hospital,Nairobi,Hospital,FBO,150,350,2023-08-15
-HF012,Aga Khan University Hospital,Nairobi,Hospital,Private,400,900,2023-08-15
-HF013,Metropolitan Hospital,Nairobi,Hospital,Private,180,400,2023-08-16
-HF014,Jamia Hospital,Nairobi,Hospital,Private,120,280,2023-08-17
-HF015,Karen Hospital,Nairobi,Hospital,Private,100,250,2023-08-18
-HF016,Kasarani Health Center,Nairobi,Health Center,Public,40,50,2023-08-19
-HF017,Kangemi Health Center,Nairobi,Health Center,Public,30,40,2023-08-20
-HF018,Kayole Health Center,Nairobi,Health Center,Public,35,45,2023-08-21
-HF019,Mathare Health Center,Nairobi,Health Center,Public,25,35,2023-08-22
-HF020,Ruiru Health Center,Kiambu,Health Center,Public,45,55,2023-08-23
-HF021,Rift Valley Provincial Hospital,Nakuru,Hospital,Public,275,580,2023-08-24
-HF022,Kitale District Hospital,Trans Nzoia,Hospital,Public,200,450,2023-08-25
-HF023,Kakamega Central Health Center,Kakamega,Health Center,Public,30,38,2023-08-26
-HF024,Mumias Health Center,Kakamega,Health Center,Public,25,32,2023-08-27
-HF025,Kisumu East Health Center,Kisumu,Health Center,Public,40,48,2023-08-28
-HF026,St. Mary's Health Center,Kisumu,Health Center,FBO,20,25,2023-08-29
-HF027,Siaya County Hospital,Siaya,Hospital,Public,180,380,2023-08-30
-HF028,Homa Bay County Hospital,Homa Bay,Hospital,Public,160,350,2023-08-31
-HF029,Migori County Hospital,Migori,Hospital,Public,170,360,2023-09-01
-HF030,Nyamira County Hospital,Nyamira,Hospital,Public,140,300,2023-09-02
-HF031,Bungoma County Hospital,Bungoma,Hospital,Public,190,420,2023-09-03
-HF032,Busia County Hospital,Busia,Hospital,Public,160,340,2023-09-04
-HF033,Kwale District Hospital,Kwale,Hospital,Public,130,280,2023-09-05
-HF034,Kilifi County Hospital,Kilifi,Hospital,Public,175,370,2023-09-06
-HF035,Tana River County Hospital,Tana River,Hospital,Public,100,220,2023-09-07
-HF036,Lamu County Hospital,Lamu,Hospital,Public,90,200,2023-09-08
-HF037,Taita Taveta County Hospital,Taita Taveta,Hospital,Public,110,240,2023-09-09
-HF038,Vihiga County Hospital,Vihiga,Hospital,Public,130,280,2023-09-10
-HF039,Nandi County Hospital,Nandi,Hospital,Public,125,270,2023-09-11
-HF040,Kericho County Hospital,Kericho,Hospital,Public,140,300,2023-09-12
-HF041,Bomet County Hospital,Bomet,Hospital,Public,120,260,2023-09-13
-HF042,Laikipia County Hospital,Laikipia,Hospital,Public,100,220,2023-09-14
-HF043,Nyandarua County Hospital,Nyandarua,Hospital,Public,95,210,2023-09-15
-HF044,Kirinyaga County Hospital,Kirinyaga,Hospital,Public,110,240,2023-09-16
-HF045,Embu County Hospital,Embu,Hospital,Public,120,260,2023-09-17
-HF046,Tharaka Nithi County Hospital,Tharaka Nithi,Hospital,Public,90,200,2023-09-18
-HF047,Meru County Hospital,Meru,Hospital,Public,150,320,2023-09-19
-HF048,Marsabit County Hospital,Marsabit,Hospital,Public,80,180,2023-09-20
-HF049,Isiolo County Hospital,Isiolo,Hospital,Public,70,160,2023-09-21
-HF050,Wajir County Hospital,Wajir,Hospital,Public,85,190,2023-09-22
-HF051,Mandera County Hospital,Mandera,Hospital,Public,90,200,2023-09-23
-HF052,Samburu County Hospital,Samburu,Hospital,Public,75,170,2023-09-24
-HF053,Turkana County Hospital,Turkana,Hospital,Public,100,220,2023-09-25
-HF054,West Pokot County Hospital,West Pokot,Hospital,Public,80,180,2023-09-26
-HF055,Elgeyo Marakwet County Hospital,Elgeyo Marakwet,Hospital,Public,85,190,2023-09-27
-HF056,Kajiado County Hospital,Kajiado,Hospital,Public,90,200,2023-09-28
-HF057,Narok County Hospital,Narok,Hospital,Public,95,210,2023-09-29
-HF058,Kiambu Level 5 Hospital,Kiambu,Hospital,Public,180,390,2023-09-30
-HF059,Machakos Level 5 Hospital,Machakos,Hospital,Public,200,430,2023-10-01
-HF060,Makueni County Hospital,Makueni,Hospital,Public,110,240,2023-10-02
-HF061,Nairobi South Hospital,Nairobi,Hospital,Private,200,450,2023-10-03
-HF062,MP Shah Hospital,Nairobi,Hospital,Private,300,680,2023-10-04
-HF063,Nairobi Hospital,Nairobi,Hospital,Private,350,780,2023-10-05
-HF064,Gertrude's Children's Hospital,Nairobi,Hospital,Private,150,340,2023-10-06
-HF065,Sarit Debra Health Center,Nairobi,Health Center,Private,20,30,2023-10-07
-HF066,Kenyatta Market Health Center,Nairobi,Health Center,Public,25,35,2023-10-08
-HF067,Utawala Health Center,Nairobi,Health Center,Public,30,40,2023-10-09
-HF068,Baba Dogo Health Center,Nairobi,Health Center,Public,20,28,2023-10-10
-HF069,Korogocho Health Center,Nairobi,Health Center,Public,25,32,2023-10-11
-HF070,Githurai Health Center,Nairobi,Health Center,Public,30,38,2023-10-12
-HF071,St. Mary's Mission Hospital 2,Mombasa,Hospital,FBO,120,280,2023-10-13
-HF072,Coptic Hospital,Nairobi,Hospital,FBO,140,310,2023-10-14
-HF073,St. Luke's Hospital,Eldoret,Hospital,FBO,130,290,2023-10-15
-HF074,Krishna Mission Hospital,Mombasa,Hospital,FBO,100,230,2023-10-16
-HF075,Nairobi East Hospital,Nairobi,Hospital,Private,160,360,2023-10-17
+facility_id,facility_name,county,facility_type,ownership,level,beds,staff_count,longitude,latitude,completion_status,date_collected
+HF001,Nairobi West Hospital,Nairobi,Hospital,Public,Level 5,200,450,36.8167,-1.2865,Completed,2023-08-15
+HF002,Kenyatta National Hospital,Nairobi,Hospital,Public,Level 6,500,1200,36.8121,-1.2997,Completed,2023-08-16
+HF003,Mombasa General Hospital,Mombasa,Hospital,Public,Level 5,350,800,39.6686,-4.0435,Completed,2023-08-17
+HF004,Kisumu Level 5 Hospital,Kisumu,Hospital,Public,Level 5,300,650,34.7659,0.0917,Completed,2023-08-18
+HF005,Eldoret Referral Hospital,Uasin Gishu,Hospital,Public,Level 5,280,600,35.2698,0.5146,Completed,2023-08-19
+HF006,Nakuru Level 5 Hospital,Nakuru,Hospital,Public,Level 5,250,550,36.0749,-0.2966,Completed,2023-08-20
+HF007,Kakamega Level 5 Hospital,Kakamega,Hospital,Public,Level 5,220,480,34.7540,0.2827,Completed,2023-08-21
+HF008,Garissa Provincial Hospital,Garissa,Hospital,Public,Level 5,180,400,39.6401,0.4536,Completed,2023-08-22
+HF009,Kisii Level 5 Hospital,Kisii,Hospital,Public,Level 5,200,450,34.7660,-0.6818,Completed,2023-08-23
+HF010,Nyeri Referral Hospital,Nyeri,Hospital,Public,Level 5,250,520,36.9554,-0.4197,Completed,2023-08-24
+HF011,St. Mary's Mission Hospital,Nairobi,Hospital,FBO,Level 5,150,350,36.8150,-1.2900,Completed,2023-08-15
+HF012,Aga Khan University Hospital,Nairobi,Hospital,Private,Level 6,400,900,36.8064,-1.3000,Completed,2023-08-15
+HF013,Metropolitan Hospital,Nairobi,Hospital,Private,Level 4,180,400,36.8200,-1.2850,Completed,2023-08-16
+HF014,Jamia Hospital,Nairobi,Hospital,Private,Level 4,120,280,36.8250,-1.2800,Completed,2023-08-17
+HF015,Karen Hospital,Nairobi,Hospital,Private,Level 4,100,250,36.7300,-1.3100,Completed,2023-08-18
+HF016,Kasarani Health Center,Nairobi,Health Center,Public,Level 3,40,50,36.8900,-1.2500,Completed,2023-08-19
+HF017,Kangemi Health Center,Nairobi,Health Center,Public,Level 3,30,40,36.7800,-1.2600,Completed,2023-08-20
+HF018,Kayole Health Center,Nairobi,Health Center,Public,Level 3,35,45,36.8700,-1.2800,Completed,2023-08-21
+HF019,Mathare Health Center,Nairobi,Health Center,Public,Level 3,25,35,36.8000,-1.2500,Completed,2023-08-22
+HF020,Ruiru Health Center,Kiambu,Health Center,Public,Level 3,45,55,36.9600,-1.1500,Completed,2023-08-23
+HF021,Rift Valley Provincial Hospital,Nakuru,Hospital,Public,Level 5,275,580,36.0700,-0.2900,Completed,2023-08-24
+HF022,Kitale District Hospital,Trans Nzoia,Hospital,Public,Level 4,200,450,35.0000,1.1500,Completed,2023-08-25
+HF023,Kakamega Central Health Center,Kakamega,Health Center,Public,Level 3,30,38,34.7500,0.2800,Completed,2023-08-26
+HF024,Mumias Health Center,Kakamega,Health Center,Public,Level 2,25,32,34.4900,0.3400,Completed,2023-08-27
+HF025,Kisumu East Health Center,Kisumu,Health Center,Public,Level 3,40,48,34.7800,0.0900,Completed,2023-08-28
+HF026,St. Mary's Health Center,Kisumu,Health Center,FBO,Level 3,20,25,34.7600,0.0950,Completed,2023-08-29
+HF027,Siaya County Hospital,Siaya,Hospital,Public,Level 4,180,380,34.0800,0.0600,Completed,2023-08-30
+HF028,Homa Bay County Hospital,Homa Bay,Hospital,Public,Level 4,160,350,34.4500,-0.5200,Completed,2023-08-31
+HF029,Migori County Hospital,Migori,Hospital,Public,Level 4,170,360,34.5800,-1.0700,Completed,2023-09-01
+HF030,Nyamira County Hospital,Nyamira,Hospital,Public,Level 4,140,300,34.9500,-0.4300,Completed,2023-09-02
+HF031,Bungoma County Hospital,Bungoma,Hospital,Public,Level 4,190,420,34.5600,0.5100,Completed,2023-09-03
+HF032,Busia County Hospital,Busia,Hospital,Public,Level 4,160,340,34.1000,0.0900,Completed,2023-09-04
+HF033,Kwale District Hospital,Kwale,Hospital,Public,Level 4,130,280,39.4600,-4.1800,Completed,2023-09-05
+HF034,Kilifi County Hospital,Kilifi,Hospital,Public,Level 4,175,370,39.8500,-3.6300,Completed,2023-09-06
+HF035,Tana River County Hospital,Tana River,Hospital,Public,Level 4,100,220,40.0100,-1.6800,Completed,2023-09-07
+HF036,Lamu County Hospital,Lamu,Hospital,Public,Level 4,90,200,40.9000,-2.2700,Completed,2023-09-08
+HF037,Taita Taveta County Hospital,Taita Taveta,Hospital,Public,Level 4,110,240,38.3700,-3.4000,Completed,2023-09-09
+HF038,Vihiga County Hospital,Vihiga,Hospital,Public,Level 4,130,280,34.7300,0.0500,Completed,2023-09-10
+HF039,Nandi County Hospital,Nandi,Hospital,Public,Level 4,125,270,34.7500,0.2200,Completed,2023-09-11
+HF040,Kericho County Hospital,Kericho,Hospital,Public,Level 4,140,300,35.3500,-0.1700,Completed,2023-09-12
+HF041,Bomet County Hospital,Bomet,Hospital,Public,Level 4,120,260,35.1500,-0.4800,Completed,2023-09-13
+HF042,Laikipia County Hospital,Laikipia,Hospital,Public,Level 4,100,220,36.7800,0.2800,Completed,2023-09-14
+HF043,Nyandarua County Hospital,Nyandarua,Hospital,Public,Level 4,95,210,36.6500,-0.4000,Completed,2023-09-15
+HF044,Kirinyaga County Hospital,Kirinyaga,Hospital,Public,Level 4,110,240,37.3800,-0.4800,Completed,2023-09-16
+HF045,Embu County Hospital,Embu,Hospital,Public,Level 4,120,260,37.4500,-0.1700,Completed,2023-09-17
+HF046,Tharaka Nithi County Hospital,Tharaka Nithi,Hospital,Public,Level 4,90,200,38.0000,-0.3500,Completed,2023-09-18
+HF047,Meru County Hospital,Meru,Hospital,Public,Level 4,150,320,37.6000,0.0500,Completed,2023-09-19
+HF048,Marsabit County Hospital,Marsabit,Hospital,Public,Level 4,80,180,37.9800,2.3400,Completed,2023-09-20
+HF049,Isiolo County Hospital,Isiolo,Hospital,Public,Level 4,70,160,38.5000,0.9800,Completed,2023-09-21
+HF050,Wajir County Hospital,Wajir,Hospital,Public,Level 4,85,190,40.0600,1.7500,Completed,2023-09-22
+HF051,Mandera County Hospital,Mandera,Hospital,Public,Level 4,90,200,41.8700,3.9400,Completed,2023-09-23
+HF052,Samburu County Hospital,Samburu,Hospital,Public,Level 4,75,170,36.9500,1.5000,Completed,2023-09-24
+HF053,Turkana County Hospital,Turkana,Hospital,Public,Level 4,100,220,35.5700,3.4700,Completed,2023-09-25
+HF054,West Pokot County Hospital,West Pokot,Hospital,Public,Level 4,80,180,35.1000,1.2000,Completed,2023-09-26
+HF055,Elgeyo Marakwet County Hospital,Elgeyo Marakwet,Hospital,Public,Level 4,85,190,35.5000,0.6500,Completed,2023-09-27
+HF056,Kajiado County Hospital,Kajiado,Hospital,Public,Level 4,90,200,36.7800,-1.8500,Completed,2023-09-28
+HF057,Narok County Hospital,Narok,Hospital,Public,Level 4,95,210,35.8600,-1.0800,Completed,2023-09-29
+HF058,Kiambu Level 5 Hospital,Kiambu,Hospital,Public,Level 5,180,390,36.8300,-1.1700,Completed,2023-09-30
+HF059,Machakos Level 5 Hospital,Machakos,Hospital,Public,Level 5,200,430,37.2600,-1.5200,Completed,2023-10-01
+HF060,Makueni County Hospital,Makueni,Hospital,Public,Level 4,110,240,37.8400,-1.7900,Completed,2023-10-02
+HF061,Nairobi South Hospital,Nairobi,Hospital,Private,Level 4,200,450,36.8400,-1.3000,Completed,2023-10-03
+HF062,MP Shah Hospital,Nairobi,Hospital,Private,Level 5,300,680,36.8200,-1.2900,Completed,2023-10-04
+HF063,Nairobi Hospital,Nairobi,Hospital,Private,Level 5,350,780,36.8100,-1.3000,Completed,2023-10-05
+HF064,Gertrude's Children's Hospital,Nairobi,Hospital,Private,Level 4,150,340,36.8000,-1.3100,Completed,2023-10-06
+HF065,Sarit Debra Health Center,Nairobi,Health Center,Private,Level 3,20,30,36.7600,-1.2900,Completed,2023-10-07
+HF066,Kenyatta Market Health Center,Nairobi,Health Center,Public,Level 2,25,35,36.8700,-1.3000,In Progress,2023-10-08
+HF067,Utawala Health Center,Nairobi,Health Center,Public,Level 2,30,40,36.9000,-1.3100,In Progress,2023-10-09
+HF068,Baba Dogo Health Center,Nairobi,Health Center,Public,Level 2,20,28,36.7700,-1.2500,In Progress,2023-10-10
+HF069,Korogocho Health Center,Nairobi,Health Center,Public,Level 2,25,32,36.7900,-1.2400,In Progress,2023-10-11
+HF070,Githurai Health Center,Nairobi,Health Center,Public,Level 3,30,38,36.8500,-1.2000,Completed,2023-10-12
+HF071,St. Mary's Mission Hospital 2,Mombasa,Hospital,FBO,Level 4,120,280,39.6700,-4.0400,Completed,2023-10-13
+HF072,Coptic Hospital,Nairobi,Hospital,FBO,Level 4,140,310,36.8100,-1.2800,Completed,2023-10-14
+HF073,St. Luke's Hospital,Eldoret,Hospital,FBO,Level 4,130,290,35.2700,0.5100,Completed,2023-10-15
+HF074,Krishna Mission Hospital,Mombasa,Hospital,FBO,Level 4,100,230,39.6600,-4.0500,Completed,2023-10-16
+HF075,Nairobi East Hospital,Nairobi,Hospital,Private,Level 4,160,360,36.8800,-1.3100,Completed,2023-10-17
+HF076,Mombasa West Health Center,Mombasa,Health Center,Public,Level 2,25,35,39.6400,-4.0500,Completed,2023-10-18
+HF077,Likoni Health Center,Mombasa,Health Center,Public,Level 3,30,40,39.5600,-4.0600,Completed,2023-10-19
+HF078,Kisauni Health Center,Mombasa,Health Center,Public,Level 3,28,38,39.6000,-4.0300,Completed,2023-10-20
+HF079,Changamwe Health Center,Mombasa,Health Center,Public,Level 2,22,30,39.6400,-4.0200,Completed,2023-10-21
+HF080,Nyali Health Center,Mombasa,Health Center,Public,Level 3,35,45,39.7000,-4.0800,Completed,2023-10-22
+HF081,Kisumu Central Health Center,Kisumu,Health Center,Public,Level 3,40,48,34.7700,0.0900,Completed,2023-10-23
+HF082,Milimani Health Center,Kisumu,Health Center,Public,Level 2,25,32,34.7600,0.0850,Completed,2023-10-24
+HF083,Nakuru East Health Center,Nakuru,Health Center,Public,Level 3,35,42,36.0800,-0.2900,Completed,2023-10-25
+HF084,Nakuru West Health Center,Nakuru,Health Center,Public,Level 2,28,35,36.0700,-0.3000,Completed,2023-10-26
+HF085,Kakamega East Health Center,Kakamega,Health Center,Public,Level 3,30,38,34.7600,0.2800,In Progress,2023-10-27
+HF086,Eldoret South Health Center,Uasin Gishu,Health Center,Public,Level 3,32,40,35.2700,0.5100,Completed,2023-10-28
+HF087,Thika Level 5 Hospital,Kiambu,Hospital,Public,Level 5,200,440,37.0700,-1.0300,Completed,2023-10-29
+HF088,Machakos Town Health Center,Machakos,Health Center,Public,Level 3,30,38,37.2600,-1.5200,Completed,2023-10-30
+HF089,Rongai Health Center,Nakuru,Health Center,Public,Level 2,25,32,36.1200,-0.2800,Completed,2023-10-31
+HF090,Kajiado North Health Center,Kajiado,Health Center,Public,Level 2,20,28,36.8500,-1.8500,In Progress,2023-11-01
+HF091,Langata Health Center,Nairobi,Health Center,Public,Level 3,28,35,36.7700,-1.3400,Completed,2023-11-02
+HF092,Westlands Health Center,Nairobi,Health Center,Public,Level 3,35,42,36.8100,-1.2600,Completed,2023-11-03
+HF093,Pentagon Health Center,Nairobi,Health Center,Public,Level 2,22,30,36.8900,-1.2800,Completed,2023-11-04
+HF094,Kilimani Health Center,Nairobi,Health Center,Public,Level 3,30,38,36.7800,-1.2900,Completed,2023-11-05
+HF095,Embakasi Health Center,Nairobi,Health Center,Public,Level 3,35,45,36.9200,-1.3000,In Progress,2023-11-06
+HF096,Kasarani Dispensary,Nairobi,Dispensary,Public,Level 2,10,15,36.8900,-1.2500,Completed,2023-11-07
+HF097,Roysambu Dispensary,Nairobi,Dispensary,Public,Level 2,8,12,36.8700,-1.2100,Completed,2023-11-08
+HF098,Clay City Dispensary,Nairobi,Dispensary,Public,Level 2,10,14,36.8500,-1.2400,Completed,2023-11-09
+HF099,Pipeline Dispensary,Nairobi,Dispensary,Public,Level 2,8,12,36.9000,-1.2700,Completed,2023-11-10
+HF100,Dagoretti Dispensary,Nairobi,Dispensary,Public,Level 2,12,16,36.9600,-1.2900,Completed,2023-11-11
+HF101,Kawangware Dispensary,Nairobi,Dispensary,Public,Level 2,10,14,36.7400,-1.2800,Completed,2023-11-12
+HF102,Riruta Dispensary,Nairobi,Dispensary,Public,Level 2,8,12,36.7700,-1.3000,Completed,2023-11-13
+HF103,Waithaka Dispensary,Nairobi,Dispensary,Public,Level 2,10,15,36.8000,-1.2700,Completed,2023-11-14
+HF104,Muguga Dispensary,Kiambu,Dispensary,Public,Level 2,8,10,36.8000,-1.1500,Completed,2023-11-15
+HF105,Redhill Dispensary,Kiambu,Dispensary,Public,Level 2,6,8,36.8300,-1.1800,Completed,2023-11-16
+HF106,Kikuyu Dispensary,Kiambu,Dispensary,Public,Level 2,10,12,36.6500,-1.2500,Completed,2023-11-17
+HF107,Gitaru Dispensary,Kiambu,Dispensary,Public,Level 2,8,10,36.7500,-1.2000,Completed,2023-11-18
+HF108,Uthiru Dispensary,Kiambu,Dispensary,Public,Level 2,6,8,36.7200,-1.2800,Completed,2023-11-19
+HF109,Karen Dispensary,Nairobi,Dispensary,Private,Level 2,8,12,36.7200,-1.3200,Completed,2023-11-20
+HF110,Lavington Dispensary,Nairobi,Dispensary,Private,Level 2,6,10,36.7900,-1.3000,Completed,2023-11-21
+HF111,Loresho Dispensary,Nairobi,Dispensary,Private,Level 2,8,10,36.7600,-1.2700,Completed,2023-11-22
+HF112,Spring Valley Dispensary,Nairobi,Dispensary,Private,Level 2,10,14,36.8300,-1.2800,Completed,2023-11-23
+HF113,Kileleshwa Dispensary,Nairobi,Dispensary,Private,Level 2,6,8,36.7700,-1.2700,Completed,2023-11-24
+HF114,Resort Dispensary,Kajiado,Dispensary,Private,Level 2,8,10,36.8000,-1.8000,In Progress,2023-11-25
+HF115,Ongata Rongai Dispensary,Kajiado,Dispensary,Public,Level 2,10,12,36.7800,-1.8200,Completed,2023-11-26
+HF116,Ngong Hills Dispensary,Kajiado,Dispensary,Public,Level 2,8,10,36.6700,-1.3700,Completed,2023-11-27
+HF117,Kiserian Dispensary,Kajiado,Dispensary,Public,Level 2,6,8,36.6200,-1.4500,Completed,2023-11-28
+HF118,Matumbo Dispensary,Kakamega,Dispensary,Public,Level 2,8,10,34.7400,0.2700,Completed,2023-11-29
+HF119,Lurambi Dispensary,Kakamega,Dispensary,Public,Level 2,10,12,34.7700,0.2900,Completed,2023-11-30
+HF120,Butere Dispensary,Kakamega,Dispensary,Public,Level 2,6,8,34.5000,0.2200,Completed,2023-12-01

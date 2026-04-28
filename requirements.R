@@ -14,6 +14,7 @@ install.packages(c(
   "ggplot2",    # Visualization
   "plotly",     # Interactive charts
   "leaflet",    # Interactive maps
+  "leaflet.plugins", # Map plugins (marker clustering)
   "DT"          # Interactive data tables
 ))
 

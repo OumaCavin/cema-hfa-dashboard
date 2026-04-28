@@ -9,6 +9,8 @@ library(dplyr)
 library(tidyr)
 library(DT)
 library(ggplot2)
+library(leaflet)
+library(leaflet.plugins)
 
 # Application configuration
 app_config <- list(
