@@ -49,18 +49,18 @@ ui <- bslib::page_navbar(
       class = "row",
       div(
         class = "col-md-6",
-        strong("CEMA Africa")
+        strong("Kenya Health Facility Assessment")
       ),
       div(
         class = "col-md-6 text-right",
-        a(href = "mailto:info@cema.africa", "Contact us: info@cema.africa")
+        a(href = "mailto:cavin.otieno012@gmail.com", "Contact: cavin.otieno012@gmail.com")
       )
     ),
     div(
       class = "row",
       style = "margin-top: 10px; color: #6c757d; font-size: 12px;",
       div(class = "col-md-12 text-center",
-          "Version 1.0.0 | Author: Cavin Otieno"
+          "Version 1.0.0 | Developed by Cavin Otieno"
       )
     )
   )
