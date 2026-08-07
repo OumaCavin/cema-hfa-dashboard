@@ -10,7 +10,7 @@ censusTabUI <- function(id) {
       class = "container",
       style = "margin-bottom: 20px;",
       h1("Kenya Health Facility Census", style = "color: #2E86AB; font-weight: bold;"),
-      p("Comprehensive analysis of 12,375 health facilities across Kenya's 47 counties."),
+      p("Comprehensive analysis of health facilities across Kenya's 47 counties."),
       tags$hr()
     ),
 
@@ -43,40 +43,44 @@ censusTabUI <- function(id) {
                 class = "container",
                 style = "margin-top: 15px;",
 
-                # KPI Summary Cards
+                # KPI Summary Cards - Exactly matching reference
                 div(
                   class = "row",
                   div(class = "col-md-2 col-sm-6",
-                      div(class = "stat-card", style = "background-color: #E3F2FD; text-align: center;",
-                          icon("hospital", class = "fa-2x"),
-                          h4("12,375", style = "color: #1565C0; margin-top: 10px;"),
-                          h6("Health Facilities", style = "color: #1565C0;"))),
+                      div(class = "stat-card", style = "background-color: #E3F2FD; text-align: center; min-height: 120px;",
+                          icon("hospital", class = "fa-2x", style = "color: #2E86AB;"),
+                          h4("12,375", style = "color: #2E86AB; margin-top: 10px; margin-bottom: 5px;"),
+                          h6("Total number of Health Facilities", style = "color: #2E86AB; font-size: 11px;"))),
                   div(class = "col-md-2 col-sm-6",
-                      div(class = "stat-card", style = "background-color: #FFF3E0; text-align: center;",
-                          icon("building", class = "fa-2x"),
-                          h4("5,779", style = "color: #E65100; margin-top: 10px;"),
-                          h6("Government (47%)", style = "color: #E65100;"))),
+                      div(class = "stat-card", style = "background-color: #FFF3E0; text-align: center; min-height: 120px;",
+                          icon("building", class = "fa-2x", style = "color: #E65100;"),
+                          h4("5,779 (47%)", style = "color: #E65100; margin-top: 10px; margin-bottom: 5px;"),
+                          h6("Facility Owned by government", style = "color: #E65100; font-size: 11px;"))),
                   div(class = "col-md-2 col-sm-6",
-                      div(class = "stat-card", style = "background-color: #E8F5E9; text-align: center;",
-                          icon("briefcase-medical", class = "fa-2x"),
-                          h4("5,654", style = "color: #2E7D32; margin-top: 10px;"),
-                          h6("Private (46%)", style = "color: #2E7D32;"))),
+                      div(class = "stat-card", style = "background-color: #E0F2F1; text-align: center; min-height: 120px;",
+                          icon("briefcase-medical", class = "fa-2x", style = "color: #00897B;"),
+                          h4("5,654 (46%)", style = "color: #00897B; margin-top: 10px; margin-bottom: 5px;"),
+                          h6("Facility Owned by private sector", style = "color: #00897B; font-size: 11px;"))),
                   div(class = "col-md-2 col-sm-6",
-                      div(class = "stat-card", style = "background-color: #F3E5F5; text-align: center;",
-                          icon("church", class = "fa-2x"),
-                          h4("788", style = "color: #7B1FA2; margin-top: 10px;"),
-                          h6("Faith Based (6%)", style = "color: #7B1FA2;"))),
+                      div(class = "stat-card", style = "background-color: #F3E5F5; text-align: center; min-height: 120px;",
+                          icon("church", class = "fa-2x", style = "color: #7B1FA2;"),
+                          h4("788 (6%)", style = "color: #7B1FA2; margin-top: 10px; margin-bottom: 5px;"),
+                          h6("Facility Owned by faith based organizations", style = "color: #7B1FA2; font-size: 11px;"))),
                   div(class = "col-md-2 col-sm-6",
-                      div(class = "stat-card", style = "background-color: #FFEBEE; text-align: center;",
-                          icon("hands-helping", class = "fa-2x"),
-                          h4("154", style = "color: #C73E1D; margin-top: 10px;"),
-                          h6("NGO (1%)", style = "color: #C73E1D;")))
+                      div(class = "stat-card", style = "background-color: #FFEBEE; text-align: center; min-height: 120px;",
+                          icon("hands-helping", class = "fa-2x", style = "color: #C73E1D;"),
+                          h4("154 (1%)", style = "color: #C73E1D; margin-top: 10px; margin-bottom: 5px;"),
+                          h6("Facility Owned by non-government organizations", style = "color: #C73E1D; font-size: 11px;")))
                 ),
 
-                # Interactive Filters
+                # Map explanation text
+                p("The map shows the location of health facilities as well as the density of the health facility.",
+                  style = "font-style: italic; color: #666; margin: 20px 0 10px 0;"),
+
+                # Interactive Filters - Exactly matching reference
                 div(
                   class = "row",
-                  style = "background-color: #F8F9FA; padding: 15px; border-radius: 10px; margin: 20px 0;",
+                  style = "background-color: #F8F9FA; padding: 15px; border-radius: 10px; margin-bottom: 20px;",
                   div(class = "col-md-3",
                       radioButtons(ns("facility_view"), "Facilities",
                                   choices = c("Facilities location" = "location",
@@ -103,13 +107,20 @@ censusTabUI <- function(id) {
                   div(class = "col-md-3",
                       selectInput(ns("select_county"), "Select County",
                                  choices = c("All Counties" = "All",
-                                             "Mombasa", "Nairobi", "Kisumu", "Nakuru", "Kakamega",
+                                             "Mombasa" = "Mombasa",
+                                             "Mombasa West" = "Mombasa West",
+                                             "Mvita" = "Mvita",
+                                             "Likoni" = "Likoni",
+                                             "Changamwe" = "Changamwe",
+                                             "Kisauni" = "Kisauni",
+                                             "Nyali" = "Nyali",
+                                             "Nairobi", "Kisumu", "Nakuru", "Kakamega",
                                              "Bungoma", "Uasin Gishu", "Meru", "Kiambu", "Machakos",
                                              "Baringo", "Homa Bay", "Kitui", "Lamu", "Isiolo"),
                                  selected = "Mombasa"))
                 ),
 
-                # Maps Section
+                # Maps Section - Three maps exactly matching reference
                 div(
                   class = "row",
                   style = "margin-top: 20px;",
@@ -117,57 +128,56 @@ censusTabUI <- function(id) {
                       div(class = "panel panel-default",
                           div(class = "panel-heading", "All Health Facilities in Kenya"),
                           div(class = "panel-body",
-                              leafletOutput(ns("kenya_overview_map"), height = "400px")))),
+                              leafletOutput(ns("kenya_overview_map"), height = "350px")))),
                   div(class = "col-md-4",
                       div(class = "panel panel-default",
-                          div(class = "panel-heading", "Filtered Facilities by Ownership"),
+                          div(class = "panel-heading", "Government/Public Entity"),
                           div(class = "panel-body",
-                              leafletOutput(ns("ownership_map"), height = "400px")))),
+                              leafletOutput(ns("ownership_map"), height = "350px"),
+                              div(style = "text-align: center; font-size: 11px;",
+                                  "Owner [blue dot] Government/Public Entity")))),
                   div(class = "col-md-4",
                       div(class = "panel panel-default",
                           div(class = "panel-heading", textOutput(ns("county_map_title"))),
                           div(class = "panel-body",
-                              leafletOutput(ns("county_map"), height = "400px"))))
+                              leafletOutput(ns("county_map"), height = "350px"))))
                 ),
 
-                # County Distribution Charts
+                # County Distribution Charts - With subtitles
                 div(
                   class = "row",
                   style = "margin-top: 20px;",
                   div(class = "col-md-6",
                       div(class = "panel panel-default",
-                          div(class = "panel-heading", "Total Number of Health Facilities Across Counties"),
+                          div(class = "panel-heading",
+                              h5("Total Number of Health Facilities Across Counties", style = "margin: 0;"),
+                              h6("All Levels", style = "margin: 0; color: #666; font-weight: normal;")),
                           div(class = "panel-body",
                               plotlyOutput(ns("total_facilities_chart"), height = "350px")))),
                   div(class = "col-md-6",
                       div(class = "panel panel-default",
-                          div(class = "panel-heading", "Number of Health Facilities Across Counties by Ownership"),
+                          div(class = "panel-heading",
+                              h5("Number of Health Facilities Across Counties by Facility Ownership and Level", style = "margin: 0;"),
+                              h6("All Levels", style = "margin: 0; color: #666; font-weight: normal;")),
                           div(class = "panel-body",
                               plotlyOutput(ns("ownership_county_chart"), height = "350px"))))
                 ),
 
-                # Legend
+                # Legend - With density scales
                 div(
                   class = "row",
                   style = "margin-top: 20px; padding: 15px; background-color: #f8f9fa; border-radius: 10px;",
-                  div(class = "col-md-12",
-                      h5("Map Legend", style = "font-weight: bold;"),
-                      div(class = "row",
-                          div(class = "col-md-2",
-                              div(style = "display: inline-block; width: 15px; height: 15px; background: #2E86AB; margin-right: 5px;"),
-                              "Government"),
-                          div(class = "col-md-2",
-                              div(style = "display: inline-block; width: 15px; height: 15px; background: #2E7D32; margin-right: 5px;"),
-                              "Private"),
-                          div(class = "col-md-2",
-                              div(style = "display: inline-block; width: 15px; height: 15px; background: #7B1FA2; margin-right: 5px;"),
-                              "Faith Based"),
-                          div(class = "col-md-2",
-                              div(style = "display: inline-block; width: 15px; height: 15px; background: #C73E1D; margin-right: 5px;"),
-                              "NGO"),
-                          div(class = "col-md-4",
-                              div(style = "display: inline-block; width: 100px; height: 15px; background: linear-gradient(to right, #E8F5E9, #2E7D32); margin-right: 5px;"),
-                              "Density (Low to High)"))))
+                  div(class = "col-md-6",
+                      h6("Density (All Levels)", style = "font-weight: bold;"),
+                      div(style = "display: inline-block; width: 200px; height: 15px; background: linear-gradient(to right, #E8F5E9, #2E7D32); border-radius: 3px;"),
+                      div(style = "margin-top: 5px; font-size: 11px;", "0", span(style = "float: right;", "1000+")),
+                      div(style = "margin-top: 15px;",
+                          div(style = "display: inline-block; width: 12px; height: 12px; background: #333; border-radius: 50%; margin-right: 5px;"),
+                          "Facilities location")),
+                  div(class = "col-md-6",
+                      h6("Density (All Levels)", style = "font-weight: bold;"),
+                      div(style = "display: inline-block; width: 200px; height: 15px; background: linear-gradient(to right, #E8F5E9, #2E7D32); border-radius: 3px;"),
+                      div(style = "margin-top: 5px; font-size: 11px;", "0", span(style = "float: right;", "200+"))))
                 )
               )
             ),
