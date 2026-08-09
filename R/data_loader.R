@@ -182,3 +182,36 @@ export_to_csv <- function(data, filename = "export.csv") {
     FALSE
   })
 }
+
+#' Load health services data from CSV file with error handling
+#' @param file_path Path to the health services CSV file
+#' @param cache Optional cache object for performance
+#' @return tibble with health services data or NULL on error
+load_health_services_data <- function(file_path = "data/sample_health_services.csv", cache = NULL) {
+  tryCatch({
+    # Check cache if provided
+    if (!is.null(cache) && !is.null(cache$get(file_path))) {
+      logger$debug(paste("Cache hit for", file_path))
+      return(cache$get(file_path))
+    }
+
+    # Load data
+    if (!file.exists(file_path)) {
+      logger$warn(paste("Health services file not found:", file_path))
+      return(NULL)
+    }
+
+    data <- read.csv(file_path, comment.char = "#", stringsAsFactors = FALSE)
+    logger$info(paste("Loaded health services data:", nrow(data), "rows"))
+
+    # Store in cache if provided
+    if (!is.null(cache)) {
+      cache$set(file_path, data)
+    }
+
+    data
+  }, error = function(e) {
+    logger$error(paste("Failed to load health services data:", e$message))
+    NULL
+  })
+}

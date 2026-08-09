@@ -1,0 +1,105 @@
+# Health Services Sample Data for Kenya HFA Dashboard
+# Author: Cavin Otieno
+# This is sample data for demonstration purposes
+
+facility_id,facility_name,county,owner,facility_level,lat,lon,service_category,service_type,offers_service,service_ready,infra_gap,personnel_gap,equipment_gap,beds
+1,Kenyatta National Hospital,Nairobi,Government,Level 6,-1.3000,36.8000,primary_health,outpatient,TRUE,TRUE,FALSE,FALSE,FALSE,1000
+2,Moi Teaching and Referral Hospital,Eldoret,Government,Level 6,0.5143,35.2698,primary_health,outpatient,TRUE,TRUE,FALSE,FALSE,FALSE,800
+3,Nairobi West Hospital,Nairobi,Private,Level 5,-1.3100,36.8100,primary_health,outpatient,TRUE,TRUE,FALSE,FALSE,FALSE,200
+4,Kenyatta University Health Centre,Nairobi,Government,Level 4,-1.1800,36.9300,primary_health,outpatient,TRUE,FALSE,FALSE,TRUE,FALSE,50
+5,Mombasa Regional Hospital,Mombasa,Government,Level 5,-4.0500,39.6700,primary_health,outpatient,TRUE,TRUE,FALSE,FALSE,FALSE,400
+6,Nakuru Level 5 Hospital,Nakuru,Government,Level 5,-0.3031,36.0800,primary_health,outpatient,TRUE,TRUE,FALSE,FALSE,FALSE,350
+7,Kakamega Provincial Hospital,Kakamega,Government,Level 5,0.2827,34.7519,primary_health,outpatient,TRUE,FALSE,TRUE,FALSE,FALSE,300
+8,Kisumu County Hospital,Kisumu,Government,Level 5,-0.1022,34.7617,primary_health,outpatient,TRUE,TRUE,FALSE,FALSE,FALSE,320
+9,St. Mary's Mission Hospital,Nairobi,Faith Based,Level 4,-1.2800,36.8200,primary_health,outpatient,TRUE,TRUE,FALSE,FALSE,FALSE,150
+10,Migori County Hospital,Migori,Government,Level 4,-1.0634,34.4661,primary_health,outpatient,TRUE,FALSE,FALSE,TRUE,TRUE,180
+11,Garissa Provincial Hospital,Garissa,Government,Level 5,0.4536,42.3024,primary_health,outpatient,TRUE,FALSE,TRUE,TRUE,FALSE,220
+12,Mandera County Hospital,Mandera,Government,Level 4,3.9367,41.8681,primary_health,outpatient,TRUE,TRUE,FALSE,FALSE,FALSE,160
+13,Kajiado County Hospital,Kajiado,Government,Level 4,-1.8521,36.7820,primary_health,outpatient,TRUE,TRUE,FALSE,FALSE,FALSE,120
+14,Lamu County Hospital,Lamu,Government,Level 4,-2.2686,40.9020,primary_health,outpatient,TRUE,FALSE,FALSE,TRUE,FALSE,100
+15,Kisii Teaching and Referral Hospital,Kisii,Government,Level 5,-0.6817,34.7660,primary_health,outpatient,TRUE,TRUE,FALSE,FALSE,FALSE,280
+16,St. Lukes Orthopaedic Hospital,Nakuru,Faith Based,Level 4,-0.3031,36.0800,specialized,orthopaedic,TRUE,TRUE,FALSE,FALSE,FALSE,120
+17,Mathari National Teaching Hospital,Nairobi,Government,Level 5,-1.2700,36.8100,specialized,mental_health,TRUE,TRUE,FALSE,FALSE,FALSE,200
+18,Kenyatta National Hospital,Nairobi,Government,Level 6,-1.3000,36.8000,laboratory,advanced_lab,TRUE,TRUE,FALSE,FALSE,FALSE,1000
+19,Moi Teaching and Referral Hospital,Eldoret,Government,Level 6,0.5143,35.2698,laboratory,advanced_lab,TRUE,TRUE,FALSE,FALSE,FALSE,800
+20,Mombasa Regional Hospital,Mombasa,Government,Level 5,-4.0500,39.6700,laboratory,basic_lab,TRUE,TRUE,FALSE,FALSE,FALSE,400
+21,Nairobi West Hospital,Nairobi,Private,Level 5,-1.3100,36.8100,laboratory,advanced_lab,TRUE,TRUE,FALSE,FALSE,FALSE,200
+22,St. Mary's Mission Hospital,Nairobi,Faith Based,Level 4,-1.2800,36.8200,laboratory,basic_lab,TRUE,TRUE,FALSE,FALSE,FALSE,150
+23,Kenyatta National Hospital,Nairobi,Government,Level 6,-1.3000,36.8000,radiology,xray,TRUE,TRUE,FALSE,FALSE,FALSE,1000
+24,Moi Teaching and Referral Hospital,Eldoret,Government,Level 6,0.5143,35.2698,radiology,xray,TRUE,TRUE,FALSE,FALSE,FALSE,800
+25,Mombasa Regional Hospital,Mombasa,Government,Level 5,-4.0500,39.6700,radiology,ultrasound,TRUE,TRUE,FALSE,FALSE,FALSE,400
+26,Nakuru Level 5 Hospital,Nakuru,Government,Level 5,-0.3031,36.0800,radiology,ultrasound,TRUE,FALSE,FALSE,TRUE,FALSE,350
+27,Kenyatta National Hospital,Nairobi,Government,Level 6,-1.3000,36.8000,critical_care,icu,TRUE,TRUE,FALSE,FALSE,FALSE,1000
+28,Moi Teaching and Referral Hospital,Eldoret,Government,Level 6,0.5143,35.2698,critical_care,icu,TRUE,TRUE,FALSE,FALSE,FALSE,800
+29,Nairobi West Hospital,Nairobi,Private,Level 5,-1.3100,36.8100,critical_care,hdu,TRUE,TRUE,FALSE,FALSE,FALSE,200
+30,Mombasa Regional Hospital,Mombasa,Government,Level 5,-4.0500,39.6700,critical_care,icu,TRUE,FALSE,TRUE,FALSE,FALSE,400
+31,Kenyatta National Hospital,Nairobi,Government,Level 6,-1.3000,36.8000,renal,dialysis,TRUE,TRUE,FALSE,FALSE,FALSE,1000
+32,Moi Teaching and Referral Hospital,Eldoret,Government,Level 6,0.5143,35.2698,renal,dialysis,TRUE,TRUE,FALSE,FALSE,FALSE,800
+33,Nairobi West Hospital,Nairobi,Private,Level 5,-1.3100,36.8100,renal,dialysis,TRUE,TRUE,FALSE,FALSE,FALSE,200
+34,Kenyatta National Hospital,Nairobi,Government,Level 6,-1.3000,36.8000,theatre,major_theatre,TRUE,TRUE,FALSE,FALSE,FALSE,1000
+35,Moi Teaching and Referral Hospital,Eldoret,Government,Level 6,0.5143,35.2698,theatre,major_theatre,TRUE,TRUE,FALSE,FALSE,FALSE,800
+36,Mombasa Regional Hospital,Mombasa,Government,Level 5,-4.0500,39.6700,theatre,minor_theatre,TRUE,TRUE,FALSE,FALSE,FALSE,400
+37,Nakuru Level 5 Hospital,Nakuru,Government,Level 5,-0.3031,36.0800,theatre,minor_theatre,TRUE,FALSE,TRUE,FALSE,FALSE,350
+38,Kakamega Provincial Hospital,Kakamega,Government,Level 5,0.2827,34.7519,theatre,major_theatre,TRUE,FALSE,TRUE,TRUE,FALSE,300
+39,Kenyatta National Hospital,Nairobi,Government,Level 6,-1.3000,36.8000,pharmacy,outpatient_pharmacy,TRUE,TRUE,FALSE,FALSE,FALSE,1000
+40,Moi Teaching and Referral Hospital,Eldoret,Government,Level 6,0.5143,35.2698,pharmacy,inpatient_pharmacy,TRUE,TRUE,FALSE,FALSE,FALSE,800
+41,Mombasa Regional Hospital,Mombasa,Government,Level 5,-4.0500,39.6700,pharmacy,outpatient_pharmacy,TRUE,TRUE,FALSE,FALSE,FALSE,400
+42,Nairobi West Hospital,Nairobi,Private,Level 5,-1.3100,36.8100,pharmacy,outpatient_pharmacy,TRUE,TRUE,FALSE,FALSE,FALSE,200
+43,Kenyatta National Hospital,Nairobi,Government,Level 6,-1.3000,36.8000,mortuary,mortuary_services,TRUE,TRUE,FALSE,FALSE,FALSE,1000
+44,Moi Teaching and Referral Hospital,Eldoret,Government,Level 6,0.5143,35.2698,mortuary,mortuary_services,TRUE,TRUE,FALSE,FALSE,FALSE,800
+45,Mombasa Regional Hospital,Mombasa,Government,Level 5,-4.0500,39.6700,mortuary,mortuary_services,TRUE,TRUE,FALSE,FALSE,FALSE,400
+46,Kenyatta National Hospital,Nairobi,Government,Level 6,-1.3000,36.8000,inpatient,general_inpatient,TRUE,TRUE,FALSE,FALSE,FALSE,1000
+47,Moi Teaching and Referral Hospital,Eldoret,Government,Level 6,0.5143,35.2698,inpatient,general_inpatient,TRUE,TRUE,FALSE,FALSE,FALSE,800
+48,Mombasa Regional Hospital,Mombasa,Government,Level 5,-4.0500,39.6700,inpatient,general_inpatient,TRUE,TRUE,FALSE,FALSE,FALSE,400
+49,Nairobi West Hospital,Nairobi,Private,Level 5,-1.3100,36.8100,inpatient,general_inpatient,TRUE,TRUE,FALSE,FALSE,FALSE,200
+50,Nakuru Level 5 Hospital,Nakuru,Government,Level 5,-0.3031,36.0800,inpatient,general_inpatient,TRUE,FALSE,TRUE,FALSE,FALSE,350
+51,Kenyatta National Hospital,Nairobi,Government,Level 6,-1.3000,36.8000,rehabilitation,physiotherapy,TRUE,TRUE,FALSE,FALSE,FALSE,1000
+52,Moi Teaching and Referral Hospital,Eldoret,Government,Level 6,0.5143,35.2698,rehabilitation,physiotherapy,TRUE,TRUE,FALSE,FALSE,FALSE,800
+53,Mombasa Regional Hospital,Mombasa,Government,Level 5,-4.0500,39.6700,rehabilitation,occupational_therapy,TRUE,TRUE,FALSE,FALSE,FALSE,400
+54,Nairobi West Hospital,Nairobi,Private,Level 5,-1.3100,36.8100,rehabilitation,physiotherapy,TRUE,TRUE,FALSE,FALSE,FALSE,200
+55,Kenyatta National Hospital,Nairobi,Government,Level 6,-1.3000,36.8000,ent,ent_services,TRUE,TRUE,FALSE,FALSE,FALSE,1000
+56,Moi Teaching and Referral Hospital,Eldoret,Government,Level 6,0.5143,35.2698,ent,ent_services,TRUE,TRUE,FALSE,FALSE,FALSE,800
+57,Mombasa Regional Hospital,Mombasa,Government,Level 5,-4.0500,39.6700,ent,ent_services,TRUE,TRUE,FALSE,FALSE,FALSE,400
+58,Kenyatta National Hospital,Nairobi,Government,Level 6,-1.3000,36.8000,eye,eye_services,TRUE,TRUE,FALSE,FALSE,FALSE,1000
+59,Moi Teaching and Referral Hospital,Eldoret,Government,Level 6,0.5143,35.2698,eye,eye_services,TRUE,TRUE,FALSE,FALSE,FALSE,800
+60,Mombasa Regional Hospital,Mombasa,Government,Level 5,-4.0500,39.6700,eye,eye_services,TRUE,FALSE,TRUE,FALSE,FALSE,400
+61,Kenyatta National Hospital,Nairobi,Government,Level 6,-1.3000,36.8000,primary_health,basic_maternity,TRUE,TRUE,FALSE,FALSE,FALSE,1000
+62,Moi Teaching and Referral Hospital,Eldoret,Government,Level 6,0.5143,35.2698,primary_health,basic_maternity,TRUE,TRUE,FALSE,FALSE,FALSE,800
+63,Mombasa Regional Hospital,Mombasa,Government,Level 5,-4.0500,39.6700,primary_health,basic_maternity,TRUE,TRUE,FALSE,FALSE,FALSE,400
+64,Nairobi West Hospital,Nairobi,Private,Level 5,-1.3100,36.8100,primary_health,comprehensive_maternity,TRUE,TRUE,FALSE,FALSE,FALSE,200
+65,Nakuru Level 5 Hospital,Nakuru,Government,Level 5,-0.3031,36.0800,primary_health,basic_maternity,TRUE,FALSE,TRUE,FALSE,FALSE,350
+66,St. Mary's Mission Hospital,Nairobi,Faith Based,Level 4,-1.2800,36.8200,primary_health,comprehensive_maternity,TRUE,TRUE,FALSE,FALSE,FALSE,150
+67,Kenyatta National Hospital,Nairobi,Government,Level 6,-1.3000,36.8000,primary_health,newborn_care,TRUE,TRUE,FALSE,FALSE,FALSE,1000
+68,Moi Teaching and Referral Hospital,Eldoret,Government,Level 6,0.5143,35.2698,primary_health,newborn_care,TRUE,TRUE,FALSE,FALSE,FALSE,800
+69,Mombasa Regional Hospital,Mombasa,Government,Level 5,-4.0500,39.6700,primary_health,newborn_care,TRUE,TRUE,FALSE,FALSE,FALSE,400
+70,Nairobi West Hospital,Nairobi,Private,Level 5,-1.3100,36.8100,primary_health,newborn_care,TRUE,TRUE,FALSE,FALSE,FALSE,200
+71,Siaya County Hospital,Siaya,Government,Level 4,0.0602,34.2389,primary_health,outpatient,TRUE,FALSE,TRUE,TRUE,TRUE,140
+72,Busia County Hospital,Busia,Government,Level 4,0.4575,34.2580,primary_health,outpatient,TRUE,FALSE,TRUE,TRUE,FALSE,130
+73,Embu Level 5 Hospital,Embu,Government,Level 5,-0.5389,37.4582,primary_health,outpatient,TRUE,TRUE,FALSE,FALSE,FALSE,180
+74,Isiolo County Hospital,Isiolo,Government,Level 4,0.3546,37.5822,primary_health,outpatient,TRUE,FALSE,TRUE,TRUE,TRUE,100
+75,Kitui County Hospital,Kitui,Government,Level 4,-1.3670,38.0106,primary_health,outpatient,TRUE,FALSE,TRUE,TRUE,FALSE,150
+76,Machakos Level 5 Hospital,Machakos,Government,Level 5,-1.5177,37.2634,primary_health,outpatient,TRUE,TRUE,FALSE,FALSE,FALSE,200
+77,Meru Level 5 Hospital,Meru,Government,Level 5,0.0500,37.6500,primary_health,outpatient,TRUE,TRUE,FALSE,FALSE,FALSE,190
+78,Muranga Level 4 Hospital,Muranga,Government,Level 4,-0.7200,37.1500,primary_health,outpatient,TRUE,FALSE,TRUE,TRUE,FALSE,120
+79,Nandi County Hospital,Nandi,Government,Level 4,0.1800,35.0300,primary_health,outpatient,TRUE,FALSE,TRUE,TRUE,FALSE,110
+80,Narok County Hospital,Narok,Government,Level 4,-1.0783,35.8604,primary_health,outpatient,TRUE,TRUE,FALSE,FALSE,FALSE,100
+81,Nyamira County Hospital,Nyamira,Government,Level 4,-0.5667,34.9500,primary_health,outpatient,TRUE,FALSE,TRUE,TRUE,FALSE,90
+82,Nyeri Provincial Hospital,Nyeri,Government,Level 5,-0.4196,36.9552,primary_health,outpatient,TRUE,TRUE,FALSE,FALSE,FALSE,220
+83,Samburu County Hospital,Samburu,Government,Level 4,1.0900,37.0500,primary_health,outpatient,TRUE,FALSE,TRUE,TRUE,TRUE,80
+84,Tharaka Nithi County Hospital,Tharaka Nithi,Government,Level 4,-0.3300,37.7000,primary_health,outpatient,TRUE,FALSE,TRUE,TRUE,FALSE,70
+85,Trans Nzoia County Hospital,Trans Nzoia,Government,Level 4,1.0500,35.0000,primary_health,outpatient,TRUE,FALSE,TRUE,TRUE,FALSE,130
+86,Turkana County Hospital,Turkana,Government,Level 4,3.1200,35.6000,primary_health,outpatient,TRUE,FALSE,TRUE,TRUE,TRUE,100
+87,Uasin Gishu District Hospital,Uasin Gishu,Government,Level 4,0.5200,35.2800,primary_health,outpatient,TRUE,TRUE,FALSE,FALSE,FALSE,150
+88,Vihiga County Hospital,Vihiga,Government,Level 4,0.0500,34.6000,primary_health,outpatient,TRUE,FALSE,TRUE,TRUE,FALSE,110
+89,West Pokot County Hospital,West Pokot,Government,Level 4,1.2400,35.0100,primary_health,outpatient,TRUE,FALSE,TRUE,TRUE,TRUE,90
+90,Nairobi Women's Hospital,Nairobi,Private,Level 4,-1.2900,36.8100,primary_health,comprehensive_maternity,TRUE,TRUE,FALSE,FALSE,FALSE,120
+91,Aga Khan University Hospital,Nairobi,Private,Level 5,-1.2600,36.8000,primary_health,outpatient,TRUE,TRUE,FALSE,FALSE,FALSE,300
+92,Aga Khan Hospital Mombasa,Mombasa,Private,Level 4,-4.0600,39.6800,primary_health,outpatient,TRUE,TRUE,FALSE,FALSE,FALSE,180
+93,Mater Hospital,Nairobi,Faith Based,Level 4,-1.3100,36.8300,primary_health,outpatient,TRUE,TRUE,FALSE,FALSE,FALSE,200
+94,St. Casmir Mission Hospital,Kiambu,Faith Based,Level 3,-1.1700,36.8300,primary_health,outpatient,TRUE,FALSE,TRUE,TRUE,FALSE,80
+95,Tenwek Mission Hospital,Bomet,Faith Based,Level 4,-0.4700,35.4700,primary_health,outpatient,TRUE,TRUE,FALSE,FALSE,FALSE,150
+96,Kijabe Mission Hospital,Kieni,Faith Based,Level 4,-0.5300,36.9500,primary_health,outpatient,TRUE,TRUE,FALSE,FALSE,FALSE,140
+97,Sigawa Mission Hospital,Homa Bay,Faith Based,Level 3,-0.5300,34.4500,primary_health,outpatient,TRUE,FALSE,TRUE,TRUE,FALSE,60
+98,Lwala Community Hospital,Rangwe,Faith Based,Level 3,-0.4300,34.5000,primary_health,outpatient,TRUE,FALSE,TRUE,TRUE,FALSE,50
+99,Miguta Health Centre,Kisumu,Government,Level 2,-0.1000,34.8000,primary_health,outpatient,TRUE,FALSE,TRUE,TRUE,TRUE,30
+100,Kend被我 Health Centre,Nairobi,NGO,Level 2,-1.3200,36.8500,primary_health,outpatient,TRUE,FALSE,TRUE,TRUE,TRUE,25

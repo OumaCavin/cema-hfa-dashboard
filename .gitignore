@@ -16,6 +16,7 @@ renv.lock
 data/*
 !data/sample_census.csv
 !data/sample_qoc.csv
+!data/sample_health_services.csv
 
 # Logs
 *.log

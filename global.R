@@ -82,6 +82,10 @@ census_data <- load_data_safe("data/sample_census.csv")
 log_message("INFO", "Loading QoC data...")
 qoc_data <- load_data_safe("data/sample_qoc.csv")
 
+# Load health services data
+log_message("INFO", "Loading health services data...")
+health_services_data <- load_data_safe("data/sample_health_services.csv")
+
 # Extract unique values for filters
 if (!is.null(census_data)) {
   county_list <- sort(unique(census_data$county))
@@ -96,6 +100,9 @@ if (!is.null(qoc_data)) {
 } else {
   quality_indicators <- character()
 }
+
+# Health services facility levels
+facility_levels <- c("All Levels", "Level 2", "Level 3", "Level 4", "Level 5", "Level 6")
 
 # Reference links
 reference_links <- list(

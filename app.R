@@ -16,6 +16,8 @@ source("R/census_module.R")
 source("R/census_server.R")
 source("R/qoc_module.R")
 source("R/qoc_server.R")
+source("R/health_services_module.R")
+source("R/health_services_server.R")
 
 # Load data and configuration
 source("global.R")
@@ -32,6 +34,12 @@ ui <- bslib::page_navbar(
   bslib::nav_panel(
     title = "Kenya Health Facility Census",
     censusTabUI("census")
+  ),
+
+  # Health Services Tab
+  bslib::nav_panel(
+    title = "Health Services Offered",
+    healthServicesTabUI("health_services")
   ),
 
   # QoC Tab
@@ -70,6 +78,9 @@ ui <- bslib::page_navbar(
 server <- function(input, output, session) {
   # Census module server
   censusTabServer("census", census_data, county_list, facility_types)
+
+  # Health Services module server
+  healthServicesTabServer("health_services", health_services_data, county_list, facility_levels)
 
   # QoC module server
   qocTabServer("qoc", qoc_data, county_list, quality_indicators)
