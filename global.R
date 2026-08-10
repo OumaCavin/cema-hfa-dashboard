@@ -86,6 +86,10 @@ qoc_data <- load_data_safe("data/sample_qoc.csv")
 log_message("INFO", "Loading health services data...")
 health_services_data <- load_data_safe("data/sample_health_services.csv")
 
+# Load infrastructure data
+log_message("INFO", "Loading infrastructure data...")
+infra_data <- load_data_safe("data/sample_infrastructure.csv")
+
 # Extract unique values for filters
 if (!is.null(census_data)) {
   county_list <- sort(unique(census_data$county))

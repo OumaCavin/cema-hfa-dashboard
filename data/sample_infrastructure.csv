@@ -1,0 +1,105 @@
+# Health Facility Infrastructure Sample Data for Kenya HFA Dashboard
+# Author: Cavin Otieno
+# This is sample data for demonstration purposes
+
+facility_id,facility_name,county,owner,facility_level,lat,lon,infrastructure_category,item_name,available,adequate,gap_score
+1,Kenyatta National Hospital,Nairobi,Government,Level 6,-1.3000,36.8000,buildings, Permanent Building,TRUE,TRUE,10
+2,Kenyatta National Hospital,Nairobi,Government,Level 6,-1.3000,36.8000,power,Electricity Connection,TRUE,TRUE,15
+3,Kenyatta National Hospital,Nairobi,Government,Level 6,-1.3000,36.8000,water,Piped Water,TRUE,TRUE,10
+4,Kenyatta National Hospital,Nairobi,Government,Level 6,-1.3000,36.8000,utilities,Internet Access,TRUE,TRUE,20
+5,Kenyatta National Hospital,Nairobi,Government,Level 6,-1.3000,36.8000,equipment,X-Ray Machine,TRUE,TRUE,15
+6,Moi Teaching and Referral Hospital,Eldoret,Government,Level 6,0.5143,35.2698,buildings,Permanent Building,TRUE,TRUE,10
+7,Moi Teaching and Referral Hospital,Eldoret,Government,Level 6,0.5143,35.2698,power,Electricity Connection,TRUE,TRUE,15
+8,Moi Teaching and Referral Hospital,Eldoret,Government,Level 6,0.5143,35.2698,water,Piped Water,TRUE,TRUE,10
+9,Moi Teaching and Referral Hospital,Eldoret,Government,Level 6,0.5143,35.2698,utilities,Internet Access,TRUE,FALSE,35
+10,Moi Teaching and Referral Hospital,Eldoret,Government,Level 6,0.5143,35.2698,equipment,CT Scanner,TRUE,TRUE,25
+11,Mombasa Regional Hospital,Mombasa,Government,Level 5,-4.0500,39.6700,buildings,Permanent Building,TRUE,TRUE,10
+12,Mombasa Regional Hospital,Mombasa,Government,Level 5,-4.0500,39.6700,power,Generator Backup,TRUE,TRUE,20
+13,Mombasa Regional Hospital,Mombasa,Government,Level 5,-4.0500,39.6700,water,Borehole,TRUE,TRUE,15
+14,Mombasa Regional Hospital,Mombasa,Government,Level 5,-4.0500,39.6700,utilities,Telephone,TRUE,TRUE,15
+15,Mombasa Regional Hospital,Mombasa,Government,Level 5,-4.0500,39.6700,waste,Incinerator,TRUE,FALSE,40
+16,Nairobi West Hospital,Nairobi,Private,Level 5,-1.3100,36.8100,buildings,Permanent Building,TRUE,TRUE,10
+17,Nairobi West Hospital,Nairobi,Private,Level 5,-1.3100,36.8100,power,Electricity Connection,TRUE,TRUE,15
+18,Nairobi West Hospital,Nairobi,Private,Level 5,-1.3100,36.8100,water,Piped Water,TRUE,TRUE,10
+19,Nairobi West Hospital,Nairobi,Private,Level 5,-1.3100,36.8100,utilities,Internet Access,TRUE,TRUE,15
+20,Nairobi West Hospital,Nairobi,Private,Level 5,-1.3100,36.8100,equipment,Laboratory Equipment,TRUE,TRUE,20
+21,Nakuru Level 5 Hospital,Nakuru,Government,Level 5,-0.3031,36.0800,buildings,Permanent Building,TRUE,TRUE,10
+22,Nakuru Level 5 Hospital,Nakuru,Government,Level 5,-0.3031,36.0800,power,Solar Power,TRUE,FALSE,30
+23,Nakuru Level 5 Hospital,Nakuru,Government,Level 5,-0.3031,36.0800,water,Rainwater Harvesting,TRUE,FALSE,25
+24,Nakuru Level 5 Hospital,Nakuru,Government,Level 5,-0.3031,36.0800,utilities,Mobile Coverage,TRUE,TRUE,10
+25,Nakuru Level 5 Hospital,Nakuru,Government,Level 5,-0.3031,36.0800,waste,Open Pit,TRUE,FALSE,45
+26,Kakamega Provincial Hospital,Kakamega,Government,Level 5,0.2827,34.7519,buildings,Semi-Permanent,TRUE,FALSE,35
+27,Kakamega Provincial Hospital,Kakamega,Government,Level 5,0.2827,34.7519,power,Electricity Connection,TRUE,FALSE,40
+28,Kakamega Provincial Hospital,Kakamega,Government,Level 5,0.2827,34.7519,water,Borehole,TRUE,TRUE,15
+29,Kakamega Provincial Hospital,Kakamega,Government,Level 5,0.2827,34.7519,utilities,Radio,TRUE,TRUE,15
+30,Kakamega Provincial Hospital,Kakamega,Government,Level 5,0.2827,34.7519,equipment,Blood Bank,TRUE,FALSE,50
+31,Kisumu County Hospital,Kisumu,Government,Level 5,-0.1022,34.7617,buildings,Permanent Building,TRUE,TRUE,10
+32,Kisumu County Hospital,Kisumu,Government,Level 5,-0.1022,34.7617,power,Electricity Connection,TRUE,TRUE,15
+33,Kisumu County Hospital,Kisumu,Government,Level 5,-0.1022,34.7617,water,Piped Water,TRUE,TRUE,10
+34,Kisumu County Hospital,Kisumu,Government,Level 5,-0.1022,34.7617,utilities,Internet Access,TRUE,FALSE,35
+35,Kisumu County Hospital,Kisumu,Government,Level 5,-0.1022,34.7617,transport,Ambulance,TRUE,TRUE,25
+36,St. Mary's Mission Hospital,Nairobi,Faith Based,Level 4,-1.2800,36.8200,buildings,Permanent Building,TRUE,TRUE,10
+37,St. Mary's Mission Hospital,Nairobi,Faith Based,Level 4,-1.2800,36.8200,power,Electricity Connection,TRUE,TRUE,15
+38,St. Mary's Mission Hospital,Nairobi,Faith Based,Level 4,-1.2800,36.8200,water,Piped Water,TRUE,TRUE,10
+39,St. Mary's Mission Hospital,Nairobi,Faith Based,Level 4,-1.2800,36.8200,utilities,Telephone,TRUE,TRUE,15
+40,St. Mary's Mission Hospital,Nairobi,Faith Based,Level 4,-1.2800,36.8200,equipment,Ultrasound,TRUE,TRUE,20
+41,Migori County Hospital,Migori,Government,Level 4,-1.0634,34.4661,buildings,Permanent Building,TRUE,FALSE,30
+42,Migori County Hospital,Migori,Government,Level 4,-1.0634,34.4661,power,Generator Backup,TRUE,TRUE,25
+43,Migori County Hospital,Migori,Government,Level 4,-1.0634,34.4661,water,Borehole,TRUE,TRUE,15
+44,Migori County Hospital,Migori,Government,Level 4,-1.0634,34.4661,utilities,Mobile Coverage,TRUE,FALSE,30
+45,Migori County Hospital,Migori,Government,Level 4,-1.0634,34.4661,waste,Contracted Service,TRUE,FALSE,35
+46,Garissa Provincial Hospital,Garissa,Government,Level 5,0.4536,42.3024,buildings,Permanent Building,TRUE,FALSE,40
+47,Garissa Provincial Hospital,Garissa,Government,Level 5,0.4536,42.3024,power,Solar Power,TRUE,FALSE,35
+48,Garissa Provincial Hospital,Garissa,Government,Level 5,0.4536,42.3024,water,Borehole,TRUE,TRUE,20
+49,Garissa Provincial Hospital,Garissa,Government,Level 5,0.4536,42.3024,utilities,Radio,TRUE,TRUE,15
+50,Garissa Provincial Hospital,Garissa,Government,Level 5,0.4536,42.3024,equipment,Operation Theatre,TRUE,FALSE,55
+51,Mandera County Hospital,Mandera,Government,Level 4,3.9367,41.8681,buildings,Permanent Building,TRUE,FALSE,35
+52,Mandera County Hospital,Mandera,Government,Level 4,3.9367,41.8681,power,Solar Power,TRUE,TRUE,20
+53,Mandera County Hospital,Mandera,Government,Level 4,3.9367,41.8681,water,Borehole,TRUE,FALSE,30
+54,Mandera County Hospital,Mandera,Government,Level 4,3.9367,41.8681,utilities,Mobile Coverage,TRUE,TRUE,15
+55,Mandera County Hospital,Mandera,Government,Level 4,3.9367,41.8681,transport,Emergency Vehicle,TRUE,FALSE,45
+56,Kajiado County Hospital,Kajiado,Government,Level 4,-1.8521,36.7820,buildings,Semi-Permanent,TRUE,FALSE,40
+57,Kajiado County Hospital,Kajiado,Government,Level 4,-1.8521,36.7820,power,Generator Backup,TRUE,FALSE,35
+58,Kajiado County Hospital,Kajiado,Government,Level 4,-1.8521,36.7820,water,Rainwater Harvesting,TRUE,FALSE,30
+59,Kajiado County Hospital,Kajiado,Government,Level 4,-1.8521,36.7820,utilities,Mobile Coverage,TRUE,TRUE,15
+60,Kajiado County Hospital,Kajiado,Government,Level 4,-1.8521,36.7820,equipment,Dental Equipment,TRUE,FALSE,50
+61,Lamu County Hospital,Lamu,Government,Level 4,-2.2686,40.9020,buildings,Permanent Building,TRUE,FALSE,30
+62,Lamu County Hospital,Lamu,Government,Level 4,-2.2686,40.9020,power,Solar Power,TRUE,TRUE,20
+63,Lamu County Hospital,Lamu,Government,Level 4,-2.2686,40.9020,water,Piped Water,TRUE,FALSE,35
+64,Lamu County Hospital,Lamu,Government,Level 4,-2.2686,40.9020,utilities,Telephone,TRUE,TRUE,15
+65,Lamu County Hospital,Lamu,Government,Level 4,-2.2686,40.9020,transport,Boat Ambulance,TRUE,TRUE,30
+66,Kisii Teaching and Referral Hospital,Kisii,Government,Level 5,-0.6817,34.7660,buildings,Permanent Building,TRUE,TRUE,10
+67,Kisii Teaching and Referral Hospital,Kisii,Government,Level 5,-0.6817,34.7660,power,Electricity Connection,TRUE,TRUE,15
+68,Kisii Teaching and Referral Hospital,Kisii,Government,Level 5,-0.6817,34.7660,water,Piped Water,TRUE,TRUE,10
+69,Kisii Teaching and Referral Hospital,Kisii,Government,Level 5,-0.6817,34.7660,utilities,Internet Access,TRUE,FALSE,40
+70,Kisii Teaching and Referral Hospital,Kisii,Government,Level 5,-0.6817,34.7660,equipment,MRI Machine,TRUE,TRUE,35
+71,St. Lukes Orthopaedic Hospital,Nakuru,Faith Based,Level 4,-0.3031,36.0800,buildings,Permanent Building,TRUE,TRUE,10
+72,St. Lukes Orthopaedic Hospital,Nakuru,Faith Based,Level 4,-0.3031,36.0800,power,Electricity Connection,TRUE,TRUE,15
+73,St. Lukes Orthopaedic Hospital,Nakuru,Faith Based,Level 4,-0.3031,36.0800,water,Piped Water,TRUE,TRUE,10
+74,St. Lukes Orthopaedic Hospital,Nakuru,Faith Based,Level 4,-0.3031,36.0800,utilities,Telephone,TRUE,TRUE,15
+75,St. Lukes Orthopaedic Hospital,Nakuru,Faith Based,Level 4,-0.3031,36.0800,equipment,X-Ray Machine,TRUE,TRUE,20
+76,Mathari National Teaching Hospital,Nairobi,Government,Level 5,-1.2700,36.8100,buildings,Permanent Building,TRUE,TRUE,10
+77,Mathari National Teaching Hospital,Nairobi,Government,Level 5,-1.2700,36.8100,power,Electricity Connection,TRUE,TRUE,15
+78,Mathari National Teaching Hospital,Nairobi,Government,Level 5,-1.2700,36.8100,water,Piped Water,TRUE,TRUE,10
+79,Mathari National Teaching Hospital,Nairobi,Government,Level 5,-1.2700,36.8100,utilities,Internet Access,TRUE,TRUE,15
+80,Mathari National Teaching Hospital,Nairobi,Government,Level 5,-1.2700,36.8100,equipment,Laboratory Equipment,TRUE,TRUE,20
+81,Aga Khan University Hospital,Nairobi,Private,Level 5,-1.2600,36.8000,buildings,Permanent Building,TRUE,TRUE,10
+82,Aga Khan University Hospital,Nairobi,Private,Level 5,-1.2600,36.8000,power,Electricity Connection,TRUE,TRUE,15
+83,Aga Khan University Hospital,Nairobi,Private,Level 5,-1.2600,36.8000,water,Piped Water,TRUE,TRUE,10
+84,Aga Khan University Hospital,Nairobi,Private,Level 5,-1.2600,36.8000,utilities,Internet Access,TRUE,TRUE,15
+85,Aga Khan University Hospital,Nairobi,Private,Level 5,-1.2600,36.8000,equipment,ICU Equipment,TRUE,TRUE,25
+86,Mater Hospital,Nairobi,Faith Based,Level 4,-1.3100,36.8300,buildings,Permanent Building,TRUE,TRUE,10
+87,Mater Hospital,Nairobi,Faith Based,Level 4,-1.3100,36.8300,power,Electricity Connection,TRUE,TRUE,15
+88,Mater Hospital,Nairobi,Faith Based,Level 4,-1.3100,36.8300,water,Piped Water,TRUE,TRUE,10
+89,Mater Hospital,Nairobi,Faith Based,Level 4,-1.3100,36.8300,utilities,Internet Access,TRUE,TRUE,15
+90,Mater Hospital,Nairobi,Faith Based,Level 4,-1.3100,36.8300,equipment,Theatre Equipment,TRUE,TRUE,20
+91,Siaya County Hospital,Siaya,Government,Level 4,0.0602,34.2389,buildings,Semi-Permanent,TRUE,FALSE,35
+92,Siaya County Hospital,Siaya,Government,Level 4,0.0602,34.2389,power,Generator Backup,TRUE,FALSE,40
+93,Siaya County Hospital,Siaya,Government,Level 4,0.0602,34.2389,water,Borehole,TRUE,TRUE,20
+94,Siaya County Hospital,Siaya,Government,Level 4,0.0602,34.2389,utilities,Mobile Coverage,TRUE,TRUE,15
+95,Siaya County Hospital,Siaya,Government,Level 4,0.0602,34.2389,waste,Incinerator,TRUE,FALSE,45
+96,Busia County Hospital,Busia,Government,Level 4,0.4575,34.2580,buildings,Permanent Building,TRUE,FALSE,30
+97,Busia County Hospital,Busia,Government,Level 4,0.4575,34.2580,power,Electricity Connection,TRUE,FALSE,35
+98,Busia County Hospital,Busia,Government,Level 4,0.4575,34.2580,water,Piped Water,TRUE,TRUE,15
+99,Busia County Hospital,Busia,Government,Level 4,0.4575,34.2580,utilities,Radio,TRUE,TRUE,15
+100,Busia County Hospital,Busia,Government,Level 4,0.4575,34.2580,transport,Ambulance,TRUE,FALSE,40

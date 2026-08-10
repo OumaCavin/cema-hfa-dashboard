@@ -17,6 +17,7 @@ data/*
 !data/sample_census.csv
 !data/sample_qoc.csv
 !data/sample_health_services.csv
+!data/sample_infrastructure.csv
 
 # Logs
 *.log

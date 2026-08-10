@@ -18,6 +18,8 @@ source("R/qoc_module.R")
 source("R/qoc_server.R")
 source("R/health_services_module.R")
 source("R/health_services_server.R")
+source("R/infrastructure_module.R")
+source("R/infrastructure_server.R")
 
 # Load data and configuration
 source("global.R")
@@ -40,6 +42,12 @@ ui <- bslib::page_navbar(
   bslib::nav_panel(
     title = "Health Services Offered",
     healthServicesTabUI("health_services")
+  ),
+
+  # Health Facility Infrastructure Tab
+  bslib::nav_panel(
+    title = "Health Facility Infrastructure",
+    infrastructureTabUI("infrastructure")
   ),
 
   # QoC Tab
@@ -81,6 +89,9 @@ server <- function(input, output, session) {
 
   # Health Services module server
   healthServicesTabServer("health_services", health_services_data, county_list, facility_levels)
+
+  # Infrastructure module server
+  infrastructureTabServer("infrastructure", infra_data, county_list, facility_levels)
 
   # QoC module server
   qocTabServer("qoc", qoc_data, county_list, quality_indicators)

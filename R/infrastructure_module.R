@@ -1,175 +1,448 @@
-# Infrastructure Tab Module for CEMA HFA Dashboard
+# Health Facility Infrastructure Module UI
 # Author: Cavin Otieno
 
 infrastructureTabUI <- function(id) {
   ns <- NS(id)
 
   tagList(
+    # Service category dropdown
     div(
-      class = "container",
-      style = "margin-bottom: 30px;",
-      h1("Health Facility Infrastructure", style = "color: #2E86AB; font-weight: bold;"),
-      p("Analysis of infrastructure availability across health facilities in Kenya."),
-      tags$hr()
+      class = "container-fluid",
+      style = "background-color: #f8f9fa; padding: 15px; margin-bottom: 20px;",
+      div(
+        class = "row",
+        div(
+          class = "col-md-12",
+          selectInput(
+            ns("selected_infra_category"),
+            "Select Infrastructure Category:",
+            choices = c(
+              "Buildings and Structures" = "buildings",
+              "Utilities" = "utilities",
+              "Power Supply" = "power",
+              "Water Supply" = "water",
+              "Communication" = "communication",
+              "Waste Management" = "waste",
+              "Medical Equipment" = "equipment",
+              "Transport" = "transport"
+            ),
+            selected = "buildings",
+            width = "400px"
+          )
+        )
+      )
     ),
 
+    # Main content area
     div(
-      class = "container",
-      style = "margin-bottom: 30px;",
+      class = "container-fluid",
 
-      h3("Infrastructure Categories", icon("building"), style = "margin: 30px 0 20px;"),
-
+      # Filters row
       div(
         class = "row",
-        div(class = "col-md-4",
-            div(class = "panel panel-info",
-                div(class = "panel-heading", "Buildings and Structures"),
-                div(class = "panel-body",
-                    plotlyOutput(ns("buildings_chart"))))),
-        div(class = "col-md-4",
-            div(class = "panel panel-info",
-                div(class = "panel-heading", "Utilities"),
-                div(class = "panel-body",
-                    plotlyOutput(ns("utilities_chart"))))),
-        div(class = "col-md-4",
-            div(class = "panel panel-info",
-                div(class = "panel-heading", "Power Supply"),
-                div(class = "panel-body",
-                    plotlyOutput(ns("power_chart")))))
+        style = "margin-bottom: 20px;",
+
+        # Select owner checkboxes
+        div(
+          class = "col-md-3",
+          div(
+            class = "panel panel-default",
+            div(
+              class = "panel-heading",
+              strong("Select Owner")
+            ),
+            div(
+              class = "panel-body",
+              checkboxGroupInput(
+                ns("owner_filter"),
+                "",
+                choices = c(
+                  "Government/Public Entity" = "Government",
+                  "Private" = "Private",
+                  "Faith Based" = "Faith Based",
+                  "Non-Governmental Organization" = "NGO"
+                ),
+                selected = "Government"
+              )
+            )
+          )
+        ),
+
+        # Facility level dropdown
+        div(
+          class = "col-md-3",
+          div(
+            class = "panel panel-default",
+            div(
+              class = "panel-heading",
+              strong("Facility Level")
+            ),
+            div(
+              class = "panel-body",
+              selectInput(
+                ns("level_filter"),
+                "",
+                choices = c("All Levels", "Level 2", "Level 3", "Level 4", "Level 5", "Level 6"),
+                selected = "All Levels",
+                width = "100%"
+              )
+            )
+          )
+        ),
+
+        # County dropdown
+        div(
+          class = "col-md-3",
+          div(
+            class = "panel panel-default",
+            div(
+              class = "panel-heading",
+              strong("County")
+            ),
+            div(
+              class = "panel-body",
+              selectInput(
+                ns("county_filter"),
+                "",
+                choices = c("All Counties", "Mombasa", "Nairobi", "Kisumu", "Nakuru", "Kakamega", "Mandera", "Kajiado", "Lamu"),
+                selected = "All Counties",
+                width = "100%"
+              )
+            )
+          )
+        ),
+
+        # View type buttons
+        div(
+          class = "col-md-3",
+          div(
+            class = "panel panel-default",
+            div(
+              class = "panel-heading",
+              strong("View Type")
+            ),
+            div(
+              class = "panel-body",
+              radioButtons(
+                ns("view_type"),
+                "",
+                choices = c(
+                  "National & County" = "national",
+                  "Geographic Location" = "geo",
+                  "Gaps Analysis" = "gaps"
+                ),
+                selected = "national",
+                inline = FALSE
+              )
+            )
+          )
+        )
       ),
 
-      div(
-        class = "row",
-        div(class = "col-md-4",
-            div(class = "panel panel-info",
-                div(class = "panel-heading", "Water Supply"),
-                div(class = "panel-body",
-                    plotlyOutput(ns("water_chart"))))),
-        div(class = "col-md-4",
-            div(class = "panel panel-info",
-                div(class = "panel-heading", "Communication"),
-                div(class = "panel-body",
-                    plotlyOutput(ns("communication_chart"))))),
-        div(class = "col-md-4",
-            div(class = "panel panel-info",
-                div(class = "panel-heading", "Waste Management"),
-                div(class = "panel-body",
-                    plotlyOutput(ns("waste_chart")))))
+      # National and County Level Content
+      conditionalPanel(
+        condition = "input.view_type == 'national'",
+        ns = ns,
+
+        # Main metrics cards
+        div(
+          class = "row",
+          style = "margin-bottom: 20px;",
+
+          # Infrastructure availability
+          div(
+            class = "col-md-6",
+            div(
+              class = "stat-card",
+              style = "background-color: #E3F2FD; padding: 20px; text-align: center; min-height: 150px;",
+              h3(
+                textOutput(ns("pct_available")),
+                style = "color: #1565C0; margin-top: 10px;"
+              ),
+              h6(
+                "of facilities have this infrastructure available",
+                style = "color: #1565C0;"
+              )
+            )
+          ),
+
+          # Infrastructure adequacy
+          div(
+            class = "col-md-6",
+            div(
+              class = "stat-card",
+              style = "background-color: #FFEBEE; padding: 20px; text-align: center; min-height: 150px;",
+              h3(
+                textOutput(ns("pct_adequate")),
+                style = "color: #C62828; margin-top: 10px;"
+              ),
+              h6(
+                "of facilities have adequate infrastructure",
+                style = "color: #C62828;"
+              )
+            )
+          )
+        ),
+
+        # Key insight text
+        div(
+          class = "row",
+          style = "margin-bottom: 20px;",
+          div(
+            class = "col-md-12",
+            div(
+              class = "alert alert-info",
+              style = "background-color: #E3F2FD; border-color: #1976D2; color: #0D47A1;",
+              tags$strong("Key Insight: "),
+              textOutput(ns("key_insight"))
+            )
+          )
+        ),
+
+        # Charts row
+        div(
+          class = "row",
+          style = "margin-bottom: 20px;",
+
+          # Infrastructure availability by item
+          div(
+            class = "col-md-6",
+            div(
+              class = "panel panel-default",
+              div(
+                class = "panel-heading",
+                strong("Infrastructure Item Availability")
+              ),
+              div(
+                class = "panel-body",
+                plotlyOutput(ns("infra_items_chart"), height = "400px")
+              )
+            )
+          ),
+
+          # County comparison charts
+          div(
+            class = "col-md-6",
+            div(
+              class = "panel panel-default",
+              div(
+                class = "panel-heading",
+                strong("County Level: Infrastructure Comparison")
+              ),
+              div(
+                class = "panel-body",
+                plotlyOutput(ns("county_comparison_chart"), height = "400px")
+              )
+            )
+          )
+        ),
+
+        # Detailed county table
+        div(
+          class = "row",
+          div(
+            class = "col-md-12",
+            div(
+              class = "panel panel-default",
+              div(
+                class = "panel-heading",
+                strong("County-Level Infrastructure Details")
+              ),
+              div(
+                class = "panel-body",
+                DT::dataTableOutput(ns("county_infra_table"))
+              )
+            )
+          )
+        )
       ),
 
-      tags$hr(),
+      # Geographic Location Content
+      conditionalPanel(
+        condition = "input.view_type == 'geo'",
+        ns = ns,
 
-      h3("Infrastructure Map", icon("map-marker-alt"), style = "margin: 30px 0 20px;"),
-      div(
-        class = "row",
-        div(class = "col-md-12",
-            div(class = "panel panel-default",
-                div(class = "panel-body",
-                    leafletOutput(ns("infrastructure_map"), height = "500px"))))
+        div(
+          class = "row",
+          style = "margin-bottom: 20px;",
+          div(
+            class = "col-md-12",
+            div(
+              class = "alert alert-success",
+              style = "background-color: #E8F5E9; border-color: #388E3C; color: #1B5E20;",
+              "The map shows the geographic distribution of health facilities by infrastructure readiness level."
+            )
+          )
+        ),
+
+        # Map display options
+        div(
+          class = "row",
+          style = "margin-bottom: 10px;",
+          div(
+            class = "col-md-3",
+            radioButtons(
+              ns("map_display"),
+              "Display:",
+              choices = c(
+                "Infrastructure Readiness" = "readiness",
+                "Availability Status" = "availability",
+                "Adequacy Level" = "adequacy"
+              ),
+              selected = "readiness"
+            )
+          )
+        ),
+
+        # Leaflet map
+        div(
+          class = "row",
+          div(
+            class = "col-md-12",
+            div(
+              class = "panel panel-default",
+              div(
+                class = "panel-body",
+                style = "padding: 0;",
+                leafletOutput(ns("infra_map"), height = "500px")
+              )
+            )
+          )
+        ),
+
+        # Legend
+        div(
+          class = "row",
+          style = "margin-top: 10px;",
+          div(
+            class = "col-md-12",
+            div(
+              style = "display: flex; align-items: center; justify-content: center;",
+              div(
+                style = "display: inline-flex; align-items: center;",
+                span("Readiness Level: "),
+                span(style = "display: inline-block; width: 30px; height: 20px; background-color: #B71C1C; margin-left: 10px;"),
+                span("Low (0-40%)"),
+                span(style = "display: inline-block; width: 30px; height: 20px; background-color: #F57C00;"),
+                span("Medium (41-70%)"),
+                span(style = "display: inline-block; width: 30px; height: 20px; background-color: #388E3C;"),
+                span("High (71-100%)")
+              )
+            )
+          )
+        )
+      ),
+
+      # Gaps Analysis Content
+      conditionalPanel(
+        condition = "input.view_type == 'gaps'",
+        ns = ns,
+
+        div(
+          class = "row",
+          style = "margin-bottom: 20px;",
+          div(
+            class = "col-md-12",
+            div(
+              class = "alert alert-warning",
+              style = "background-color: #FFF3E0; border-color: #F57C00; color: #E65100;",
+              tags$strong("Gap Analysis: "),
+              "Identifying infrastructure gaps across health facilities by category and county."
+            )
+          )
+        ),
+
+        # Gap metrics
+        div(
+          class = "row",
+          style = "margin-bottom: 20px;",
+
+          div(
+            class = "col-md-4",
+            div(
+              class = "stat-card",
+              style = "background-color: #FFF3E0; padding: 20px; text-align: center;",
+              h3(textOutput(ns("gap_count")), style = "color: #E65100;"),
+              h6("Facilities with Infrastructure Gaps", style = "color: #E65100;")
+            )
+          ),
+
+          div(
+            class = "col-md-4",
+            div(
+              class = "stat-card",
+              style = "background-color: #FCE4EC; padding: 20px; text-align: center;",
+              h3(textOutput(ns("critical_gap_count")), style = "color: #AD1457;"),
+              h6("Critical Gap Facilities", style = "color: #AD1457;")
+            )
+          ),
+
+          div(
+            class = "col-md-4",
+            div(
+              class = "stat-card",
+              style = "background-color: #E8EAF6; padding: 20px; text-align: center;",
+              h3(textOutput(ns("avg_gap_score")), style = "color: #3949AB;"),
+              h6("Average Gap Score", style = "color: #3949AB;")
+            )
+          )
+        ),
+
+        # Gap analysis charts
+        div(
+          class = "row",
+          style = "margin-bottom: 20px;",
+
+          div(
+            class = "col-md-6",
+            div(
+              class = "panel panel-default",
+              div(
+                class = "panel-heading",
+                strong("Top Infrastructure Gaps by Item")
+              ),
+              div(
+                class = "panel-body",
+                plotlyOutput(ns("gap_items_chart"), height = "300px")
+              )
+            )
+          ),
+
+          div(
+            class = "col-md-6",
+            div(
+              class = "panel panel-default",
+              div(
+                class = "panel-heading",
+                strong("Top Counties with Infrastructure Gaps")
+              ),
+              div(
+                class = "panel-body",
+                plotlyOutput(ns("gap_counties_chart"), height = "300px")
+              )
+            )
+          )
+        ),
+
+        # Detailed gaps table
+        div(
+          class = "row",
+          div(
+            class = "col-md-12",
+            div(
+              class = "panel panel-default",
+              div(
+                class = "panel-heading",
+                strong("Detailed Infrastructure Gap Analysis by Facility")
+              ),
+              div(
+                class = "panel-body",
+                DT::dataTableOutput(ns("gaps_table"))
+              )
+            )
+          )
+        )
       )
     )
   )
-}
-
-infrastructureTabServer <- function(id, census_data, county_list) {
-  moduleServer(id, function(input, output, session) {
-    ns <- session$ns
-
-    output$buildings_chart <- renderPlotly({
-      buildings_data <- data.frame(
-        category = c("Permanent Buildings", "Semi-Permanent", "Temporary Structures", "Mixed"),
-        percentage = c(72, 15, 5, 8)
-      )
-
-      plot_ly(buildings_data, x = ~category, y = ~percentage, type = "bar",
-              marker = list(color = c("#2E86AB", "#A23B72", "#F18F01", "#28A745"))) %>%
-        layout(title = "Building Types",
-               xaxis = list(title = ""),
-               yaxis = list(title = "Percentage (%)"))
-    })
-
-    output$utilities_chart <- renderPlotly({
-      utilities_data <- data.frame(
-        utility = c("Electricity", "Water", "Internet", "Telephone"),
-        available = c(89, 85, 42, 65)
-      )
-
-      plot_ly(utilities_data, x = ~utility, y = ~available, type = "bar",
-              marker = list(color = "#2E86AB"),
-              text = ~paste0(available, "%"),
-              textposition = "auto") %>%
-        layout(title = "Basic Utilities Availability",
-               xaxis = list(title = ""),
-               yaxis = list(title = "Percentage Available (%)"))
-    })
-
-    output$power_chart <- renderPlotly({
-      power_data <- data.frame(
-        source = c("National Grid", "Generator", "Solar", "None"),
-        facilities = c(78, 35, 22, 5)
-      )
-
-      plot_ly(power_data, labels = ~source, values = ~facilities, type = "pie",
-              marker = list(colors = c("#2E86AB", "#F18F01", "#28A745", "#C73E1D"))) %>%
-        layout(title = "Power Source Distribution")
-    })
-
-    output$water_chart <- renderPlotly({
-      water_data <- data.frame(
-        source = c("Piped Water", "Borehole", "Rainwater", "Other"),
-        percentage = c(65, 20, 8, 7)
-      )
-
-      plot_ly(water_data, labels = ~source, values = ~percentage, type = "pie",
-              marker = list(colors = c("#2E86AB", "#A23B72", "#F18F01", "#28A745"))) %>%
-        layout(title = "Water Source Distribution")
-    })
-
-    output$communication_chart <- renderPlotly({
-      comm_data <- data.frame(
-        type = c("Mobile Phone", "Internet", "Radio", "Computer"),
-        percentage = c(95, 42, 55, 38)
-      )
-
-      plot_ly(comm_data, x = ~type, y = ~percentage, type = "bar",
-              marker = list(color = "#A23B72"),
-              text = ~paste0(percentage, "%"),
-              textposition = "auto") %>%
-        layout(title = "Communication Facilities",
-               xaxis = list(title = ""),
-               yaxis = list(title = "Percentage (%)"))
-    })
-
-    output$waste_chart <- renderPlotly({
-      waste_data <- data.frame(
-        method = c("Incineration", "Open Pit", "Contracted", "None"),
-        percentage = c(45, 30, 15, 10)
-      )
-
-      plot_ly(waste_data, x = ~method, y = ~percentage, type = "bar",
-              marker = list(color = "#28A745"),
-              text = ~paste0(percentage, "%"),
-              textposition = "auto") %>%
-        layout(title = "Waste Management Methods",
-               xaxis = list(title = ""),
-               yaxis = list(title = "Percentage (%)"))
-    })
-
-    output$infrastructure_map <- renderLeaflet({
-      facilities <- data.frame(
-        name = c("Kenyatta National Hospital", "Mombasa General Hospital", "Kisumu Level 5",
-                 "Nakuru Provincial Hospital", "Kakamega County Hospital"),
-        lat = c(-1.2839, -4.0435, -0.0600, -0.3031, 0.2828),
-        lng = c(36.8172, 39.6685, 34.7676, 36.0724, 34.7523),
-        readiness = c(95, 78, 72, 68, 65)
-      )
-
-      leaflet(facilities) %>%
-        addTiles() %>%
-        addCircleMarkers(~lng, ~lat,
-                        popup = ~paste0(name, "<br>Readiness: ", readiness, "%"),
-                        radius = 10,
-                        color = "#2E86AB")
-    })
-  })
 }
