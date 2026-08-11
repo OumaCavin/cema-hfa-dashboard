@@ -18,6 +18,8 @@ data/*
 !data/sample_qoc.csv
 !data/sample_health_services.csv
 !data/sample_infrastructure.csv
+!data/sample_basic_amenities.csv
+!data/sample_infection_prevention.csv
 
 # Logs
 *.log

@@ -1,0 +1,80 @@
+# Infection Prevention Sample Data for Kenya HFA Dashboard
+# Author: Cavin Otieno
+# This is sample data for demonstration purposes
+
+county,indicator_code,indicator_name,proportion
+Nairobi,water_soap,Water and soap available,95
+Nairobi,alcohol_rub,Alcohol-based hand rub,88
+Nairobi,waste_segregation,Waste segregation in place,85
+Nairobi,sharps_containers,Sharps containers available,92
+Nairobi,ppe_available,PPE always available,90
+Mombasa,water_soap,Water and soap available,88
+Mombasa,alcohol_rub,Alcohol-based hand rub,78
+Mombasa,waste_segregation,Waste segregation in place,82
+Mombasa,sharps_containers,Sharps containers available,86
+Mombasa,ppe_available,PPE always available,82
+Kisumu,water_soap,Water and soap available,85
+Kisumu,alcohol_rub,Alcohol-based hand rub,75
+Kisumu,waste_segregation,Waste segregation in place,78
+Kisumu,sharps_containers,Sharps containers available,82
+Kisumu,ppe_available,PPE always available,80
+Nakuru,water_soap,Water and soap available,82
+Nakuru,alcohol_rub,Alcohol-based hand rub,72
+Nakuru,waste_segregation,Waste segregation in place,75
+Nakuru,sharps_containers,Sharps containers available,78
+Nakuru,ppe_available,PPE always available,76
+Kakamega,water_soap,Water and soap available,78
+Kakamega,alcohol_rub,Alcohol-based hand rub,65
+Kakamega,waste_segregation,Waste segregation in place,68
+Kakamega,sharps_containers,Sharps containers available,72
+Kakamega,ppe_available,PPE always available,70
+Bungoma,water_soap,Water and soap available,75
+Bungoma,alcohol_rub,Alcohol-based hand rub,62
+Bungoma,waste_segregation,Waste segregation in place,65
+Bungoma,sharps_containers,Sharps containers available,70
+Bungoma,ppe_available,PPE always available,68
+Homa Bay,water_soap,Water and soap available,80
+Homa Bay,alcohol_rub,Alcohol-based hand rub,70
+Homa Bay,waste_segregation,Waste segregation in place,73
+Homa Bay,sharps_containers,Sharps containers available,77
+Homa Bay,ppe_available,PPE always available,75
+Kiambu,water_soap,Water and soap available,90
+Kiambu,alcohol_rub,Alcohol-based hand rub,82
+Kiambu,waste_segregation,Waste segregation in place,85
+Kiambu,sharps_containers,Sharps containers available,88
+Kiambu,ppe_available,PPE always available,86
+Machakos,water_soap,Water and soap available,76
+Machakos,alcohol_rub,Alcohol-based hand rub,64
+Machakos,waste_segregation,Waste segregation in place,68
+Machakos,sharps_containers,Sharps containers available,72
+Machakos,ppe_available,PPE always available,70
+Nyeri,water_soap,Water and soap available,92
+Nyeri,alcohol_rub,Alcohol-based hand rub,85
+Nyeri,waste_segregation,Waste segregation in place,88
+Nyeri,sharps_containers,Sharps containers available,90
+Nyeri,ppe_available,PPE always available,88
+Garissa,water_soap,Water and soap available,62
+Garissa,alcohol_rub,Alcohol-based hand rub,52
+Garissa,waste_segregation,Waste segregation in place,55
+Garissa,sharps_containers,Sharps containers available,60
+Garissa,ppe_available,PPE always available,58
+Mandera,water_soap,Water and soap available,55
+Mandera,alcohol_rub,Alcohol-based hand rub,45
+Mandera,waste_segregation,Waste segregation in place,48
+Mandera,sharps_containers,Sharps containers available,52
+Mandera,ppe_available,PPE always available,50
+Turkana,water_soap,Water and soap available,48
+Turkana,alcohol_rub,Alcohol-based hand rub,38
+Turkana,waste_segregation,Waste segregation in place,42
+Turkana,sharps_containers,Sharps containers available,45
+Turkana,ppe_available,PPE always available,42
+Samburu,water_soap,Water and soap available,52
+Samburu,alcohol_rub,Alcohol-based hand rub,42
+Samburu,waste_segregation,Waste segregation in place,45
+Samburu,sharps_containers,Sharps containers available,50
+Samburu,ppe_available,PPE always available,48
+Elgeyo Marakwet,water_soap,Water and soap available,70
+Elgeyo Marakwet,alcohol_rub,Alcohol-based hand rub,58
+Elgeyo Marakwet,waste_segregation,Waste segregation in place,62
+Elgeyo Marakwet,sharps_containers,Sharps containers available,65
+Elgeyo Marakwet,ppe_available,PPE always available,63

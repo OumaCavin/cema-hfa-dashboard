@@ -90,6 +90,14 @@ health_services_data <- load_data_safe("data/sample_health_services.csv")
 log_message("INFO", "Loading infrastructure data...")
 infra_data <- load_data_safe("data/sample_infrastructure.csv")
 
+# Load basic amenities data
+log_message("INFO", "Loading basic amenities data...")
+amenities_data <- load_data_safe("data/sample_basic_amenities.csv")
+
+# Load infection prevention data
+log_message("INFO", "Loading infection prevention data...")
+ipc_data <- load_data_safe("data/sample_infection_prevention.csv")
+
 # Extract unique values for filters
 if (!is.null(census_data)) {
   county_list <- sort(unique(census_data$county))

@@ -1,0 +1,85 @@
+# Basic Amenities Sample Data for Kenya HFA Dashboard
+# Author: Cavin Otieno
+# This is sample data for demonstration purposes
+
+county,indicator_code,indicator_name,proportion,facilities_count,total_facilities
+Nairobi,power_source,Reliable power source,92,450,489
+Nairobi,ehrs,Electronic health information system,63,308,489
+Nairobi,security,Security mechanism in place,91,445,489
+Nairobi,water_source,Reliable water source,89,435,489
+Nairobi,dhis,Report through DHIS,88,430,489
+Mombasa,power_source,Reliable power source,88,320,364
+Mombasa,ehrs,Electronic health information system,56,204,364
+Mombasa,security,Security mechanism in place,85,309,364
+Mombasa,water_source,Reliable water source,86,313,364
+Mombasa,dhis,Report through DHIS,82,298,364
+Kisumu,power_source,Reliable power source,85,280,329
+Kisumu,ehrs,Electronic health information system,53,174,329
+Kisumu,security,Security mechanism in place,83,273,329
+Kisumu,water_source,Reliable water source,84,276,329
+Kisumu,dhis,Report through DHIS,80,263,329
+Nakuru,power_source,Reliable power source,86,290,337
+Nakuru,ehrs,Electronic health information system,48,162,337
+Nakuru,security,Security mechanism in place,84,283,337
+Nakuru,water_source,Reliable water source,85,286,337
+Nakuru,dhis,Report through DHIS,81,273,337
+Kakamega,power_source,Reliable power source,78,340,436
+Kakamega,ehrs,Electronic health information system,28,122,436
+Kakamega,security,Security mechanism in place,75,327,436
+Kakamega,water_source,Reliable water source,77,336,436
+Kakamega,dhis,Report through DHIS,72,314,436
+Bungoma,power_source,Reliable power source,76,310,408
+Bungoma,ehrs,Electronic health information system,25,102,408
+Bungoma,security,Security mechanism in place,72,294,408
+Bungoma,water_source,Reliable water source,74,302,408
+Bungoma,dhis,Report through DHIS,70,286,408
+Homa Bay,power_source,Reliable power source,84,180,214
+Homa Bay,ehrs,Electronic health information system,58,124,214
+Homa Bay,security,Security mechanism in place,82,175,214
+Homa Bay,water_source,Reliable water source,83,178,214
+Homa Bay,dhis,Report through DHIS,79,169,214
+Kiambu,power_source,Reliable power source,90,285,317
+Kiambu,ehrs,Electronic health information system,56,177,317
+Kiambu,security,Security mechanism in place,88,279,317
+Kiambu,water_source,Reliable water source,89,282,317
+Kiambu,dhis,Report through DHIS,86,273,317
+Machakos,power_source,Reliable power source,82,250,305
+Machakos,ehrs,Electronic health information system,25,76,305
+Machakos,security,Security mechanism in place,80,244,305
+Machakos,water_source,Reliable water source,81,247,305
+Machakos,dhis,Report through DHIS,78,238,305
+Nyeri,power_source,Reliable power source,89,195,219
+Nyeri,ehrs,Electronic health information system,20,44,219
+Nyeri,security,Security mechanism in place,87,191,219
+Nyeri,water_source,Reliable water source,88,193,219
+Nyeri,dhis,Report through DHIS,85,186,219
+Garissa,power_source,Reliable power source,65,85,131
+Garissa,ehrs,Electronic health information system,31,41,131
+Garissa,security,Security mechanism in place,62,81,131
+Garissa,water_source,Reliable water source,64,84,131
+Garissa,dhis,Report through DHIS,60,79,131
+Mandera,power_source,Reliable power source,58,72,124
+Mandera,ehrs,Electronic health information system,15,19,124
+Mandera,security,Security mechanism in place,55,68,124
+Mandera,water_source,Reliable water source,57,71,124
+Mandera,dhis,Report through DHIS,52,64,124
+Turkana,power_source,Reliable power source,45,48,107
+Turkana,ehrs,Electronic health information system,12,13,107
+Turkana,security,Security mechanism in place,42,45,107
+Turkana,water_source,Reliable water source,44,47,107
+Turkana,dhis,Report through DHIS,40,43,107
+Samburu,power_source,Reliable power source,48,32,67
+Samburu,ehrs,Electronic health information system,9,6,67
+Samburu,security,Security mechanism in place,45,30,67
+Samburu,water_source,Reliable water source,47,31,67
+Samburu,dhis,Report through DHIS,43,29,67
+Elgeyo Marakwet,power_source,Reliable power source,72,95,132
+Elgeyo Marakwet,ehrs,Electronic health information system,5,7,132
+Elgeyo Marakwet,security,Security mechanism in place,70,92,132
+Elgeyo Marakwet,water_source,Reliable water source,71,94,132
+Elgeyo Marakwet,dhis,Report through DHIS,68,90,132
+Narok,power_source,Reliable power source,52,58,112
+Narok,ehrs,Electronic health information system,10,11,112
+Narok,security,Security mechanism in place,50,56,112
+Narok,water_source,Reliable water source,51,57,112
+Narok,dhis,Report through DHIS,48,54,112

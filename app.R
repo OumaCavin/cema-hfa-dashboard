@@ -20,6 +20,10 @@ source("R/health_services_module.R")
 source("R/health_services_server.R")
 source("R/infrastructure_module.R")
 source("R/infrastructure_server.R")
+source("R/basic_amenities_module.R")
+source("R/basic_amenities_server.R")
+source("R/infection_prevention_module.R")
+source("R/infection_prevention_server.R")
 
 # Load data and configuration
 source("global.R")
@@ -48,6 +52,18 @@ ui <- bslib::page_navbar(
   bslib::nav_panel(
     title = "Health Facility Infrastructure",
     infrastructureTabUI("infrastructure")
+  ),
+
+  # Basic Amenities Tab
+  bslib::nav_panel(
+    title = "Basic Amenities",
+    basicAmenitiesTabUI("basic_amenities")
+  ),
+
+  # Infection Prevention Tab
+  bslib::nav_panel(
+    title = "Infection Prevention",
+    infectionPreventionTabUI("infection_prevention")
   ),
 
   # QoC Tab
@@ -92,6 +108,12 @@ server <- function(input, output, session) {
 
   # Infrastructure module server
   infrastructureTabServer("infrastructure", infra_data, county_list, facility_levels)
+
+  # Basic Amenities module server
+  basicAmenitiesTabServer("basic_amenities", amenities_data, county_list)
+
+  # Infection Prevention module server
+  infectionPreventionTabServer("infection_prevention", ipc_data, county_list)
 
   # QoC module server
   qocTabServer("qoc", qoc_data, county_list, quality_indicators)
